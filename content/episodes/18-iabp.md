@@ -5,6 +5,7 @@ date: 2026-09-11
 duration: 27
 topic: Mechanical circulatory support
 podbean: https://cardiacoutput.podbean.com/e/intra-aortic-balloon-pumps-timing-traces-and-trials/
+physiology: 42, 2, 6, 5
 summary: Helium for two reasons, supply up and demand down at once, reading the trace on 1:2, the four timing errors sorted by harm, and why there's a balloon pump in bed four despite the trials.
 ---
 Two in the morning, day one after a long CABG. The patient has a balloon pump in, the augmented pressure has dropped, and the urine output has fallen away over the last three hours. The easiest thing in the world at that hour is to re-zero the transducer, decide the trace looks a bit better, and go back to what you were doing. By the end of this you'll know exactly why that's the wrong answer.

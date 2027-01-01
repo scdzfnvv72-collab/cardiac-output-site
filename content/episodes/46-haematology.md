@@ -5,6 +5,7 @@ date: 2026-12-03
 duration: 20
 topic: Bleeding and haemostasis
 podbean: https://cardiacoutput.podbean.com/e/haematology-for-cardiac-anaesthesia-and-intensive-care/
+physiology: 41, 11
 summary: INR 2.4, platelets 49, four units of plasma requested, and a normal viscoelastic trace. Which one do you believe? Anaemia, anticoagulants, five blind spots of TEG and ROTEM, HIT, ECMO and antithrombotics after surgery.
 ---
 A patient with cirrhosis needs a chest drain after valve surgery. INR 2.4, APTT 50, platelets 49. Four units of plasma have been requested. But the viscoelastic test is normal. Which one do you believe?

@@ -16,10 +16,45 @@ const SITE = {
   cfToken: "PASTE_TOKEN_HERE",
 };
 
+/* ---------- LaTeX subset → MathML (covers the equations in content/physiology) ---------- */
+const MATH_SYM = { times: "×", approx: "≈", sigma: "σ", pi: "π", eta: "η", theta: "θ", Delta: "Δ" };
+function mathml(tex) {
+  const tok = tex.match(/\\[a-zA-Z]+|\\.|\d+(?:\.\d+)?|\S/g) || [];
+  let i = 0;
+  const row = (a) => (a.length === 1 ? a[0] : `<mrow>${a.join("")}</mrow>`);
+  const group = () => { if (tok[i] !== "{") return atom(); i++; const r = []; while (i < tok.length && tok[i] !== "}") r.push(scripted()); i++; return row(r); };
+  const text = () => { let s = ""; i++; while (tok[i] !== "}") { const t = tok[i++];
+    if (t === "\\ " || t === "\\,") s += "\u00a0"; else if (t === "^") { let p = ""; i++; while (tok[i] !== "}") p += tok[i++]; i++; s += [...p].map((c) => ({ "-": "⁻", 5: "⁵" })[c] || fail("^" + c)).join(""); } else s += t; } i++; return `<mtext>${esc(s)}</mtext>`; };
+  const fail = (t) => { throw new Error(`Equation uses "${t}", which build.mjs cannot draw: ${tex}`); };
+  function atom() {
+    const t = tok[i++];
+    if (t === undefined) fail("end of input");
+    if (t === "{") { i--; return group(); }
+    if (t === "\\frac") { const a = group(); return `<mfrac>${a}${group()}</mfrac>`; }
+    if (t === "\\mathrm") return text();
+    if (t === "\\left" || t === "\\right") return `<mo stretchy="true">${esc(tok[i++])}</mo>`;
+    if (t === "\\ " || t === "\\,") return `<mspace width="0.3em"/>`;
+    if (/^\\(ln|log|max|cos)$/.test(t)) return `<mi>${t.slice(1)}</mi>`;
+    if (t[0] === "\\") { const s = MATH_SYM[t.slice(1)] || fail(t); return /[×≈]/.test(s) ? `<mo>${s}</mo>` : `<mi>${s}</mi>`; }
+    if (/^\d/.test(t)) return `<mn>${t}</mn>`;
+    if (/[a-zA-Z]/.test(t)) return `<mi>${t}</mi>`;
+    return `<mo${/[()[\]]/.test(t) ? ' stretchy="false"' : ""}>${t === "-" ? "−" : esc(t)}</mo>`;
+  }
+  function scripted() {
+    const base = atom(); let sub, sup;
+    while (tok[i] === "_" || tok[i] === "^") { if (tok[i++] === "_") sub = group(); else sup = group(); }
+    return sub && sup ? `<msubsup>${base}${sub}${sup}</msubsup>` : sub ? `<msub>${base}${sub}</msub>` : sup ? `<msup>${base}${sup}</msup>` : base;
+  }
+  const out = [];
+  while (i < tok.length) out.push(scripted());
+  return `<div class="equation"><math display="block"><mrow>${out.join("")}</mrow></math></div>`;
+}
+
 /* ---------- tiny markdown ---------- */
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 function inline(s) {
   return esc(s)
+    .replace(/([A-Za-zπ])\\_([A-Za-z0-9]+)/g, "$1<sub>$2</sub>")
     .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
     .replace(/\*(.+?)\*/g, "<em>$1</em>")
     .replace(/`(.+?)`/g, "<code>$1</code>")
@@ -49,11 +84,16 @@ function md(src) {
       }).join("")}</ol></details>`);
       i = j + 1; continue;
     }
+    if (/^::: objectives\s*$/.test(l)) { flushP(p); out.push(`<div class="callout objectives"><strong>Learning objectives.</strong> ${inline(lines[i + 1])}</div>`); i += 3; continue; }
+    if (/^::: figure /.test(l)) { flushP(p); const src = l.slice(11).trim(); out.push(`<figure class="diagram"><div class="scroll"><img src="../assets/physiology/${src}" alt="Diagram: ${esc(lines[i + 1])}" loading="lazy"></div><figcaption>${inline(lines[i + 2])}</figcaption></figure>`); i += 4; continue; }
+    if (/^```latex\s*$/.test(l)) { flushP(p); let j = i + 1, b = []; while (lines[j] !== "```") b.push(lines[j++]); out.push(mathml(b.join(" "))); i = j + 1; continue; }
+    if (/^\| /.test(l)) { flushP(p); const rows = []; while (i < lines.length && /^\|/.test(lines[i])) rows.push(lines[i++].trim().replace(/^\||\|$/g, "").split("|").map((c) => inline(c.trim())));
+      out.push(`<div class="scroll"><table><thead><tr>${rows[0].map((c) => `<th scope="col">${c}</th>`).join("")}</tr></thead><tbody>${rows.slice(2).map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`); continue; }
     if (/^### /.test(l)) { flushP(p); out.push(`<h3>${inline(l.slice(4))}</h3>`); i++; continue; }
     if (/^## /.test(l)) { flushP(p); out.push(`<h2 id="${slug(l.slice(3))}">${inline(l.slice(3))}</h2>`); i++; continue; }
     if (/^> /.test(l)) { flushP(p); let b = []; while (i < lines.length && /^> /.test(lines[i])) b.push(lines[i++].slice(2)); out.push(`<blockquote>${inline(b.join(" "))}</blockquote>`); continue; }
     if (/^[-*] /.test(l)) { flushP(p); let b = []; while (i < lines.length && /^[-*] /.test(lines[i])) b.push(lines[i++].slice(2)); out.push(`<ul>${b.map((x) => `<li>${inline(x)}</li>`).join("")}</ul>`); continue; }
-    if (/^\d+\. /.test(l)) { flushP(p); let b = []; while (i < lines.length && /^\d+\. /.test(lines[i])) b.push(lines[i++].replace(/^\d+\. /, "")); out.push(`<ol>${b.map((x) => `<li>${inline(x)}</li>`).join("")}</ol>`); continue; }
+    if (/^\d+\. /.test(l)) { flushP(p); const start = parseInt(l, 10); let b = []; while (i < lines.length && /^\d+\. /.test(lines[i])) b.push(lines[i++].replace(/^\d+\. /, "")); out.push(`<ol${start > 1 ? ` start="${start}"` : ""}>${b.map((x) => `<li>${inline(x)}</li>`).join("")}</ol>`); continue; }
     if (!l.trim()) { flushP(p); i++; continue; }
     p.push(l.trim()); i++;
   }
@@ -63,10 +103,11 @@ function md(src) {
 function renderQA(block) {
   const qs = block.split(/\n(?=Q: )/).map((s) => s.trim()).filter(Boolean);
   return `<div class="qa">${qs.map((q, n) => {
-    const Q = (q.match(/^Q: ([\s\S]*?)(?=\nA: )/) || [])[1] || "";
+    const Q = (q.match(/^Q: ([\s\S]*?)(?=\n[HA]: )/) || [])[1] || "";
+    const H = (q.match(/\nH: (.*)/) || [])[1] || "";
     const A = (q.match(/\nA: ([\s\S]*?)(?=\nR: |$)/) || [])[1] || "";
     const R = (q.match(/\nR: ([\s\S]*)$/) || [])[1] || "";
-    return `<details class="q"><summary><span class="qn">${n + 1}</span>${inline(Q.trim())}</summary>
+    return `<details class="q"><summary><span class="qn">${n + 1}</span><span>${inline(Q.trim())}${H ? `<small class="hint">Hint: ${inline(H)}</small>` : ""}</span></summary>
       <div class="a"><p class="answer">${inline(A.trim())}</p>${R ? `<p class="reason">${inline(R.trim())}</p>` : ""}</div></details>`;
   }).join("")}</div>`;
 }
@@ -88,8 +129,43 @@ function parse(file) {
   return meta;
 }
 const episodes = readdirSync("content/episodes").filter((f) => f.endsWith(".md")).map((f) => parse(join("content/episodes", f))).sort((a, b) => b.number - a.number);
+const num = (s) => (s || "").split(",").map(Number).filter(Boolean);
+const chapters = readdirSync("content/physiology").filter((f) => /^\d+-.*\.md$/.test(f)).map((f) => parse(join("content/physiology", f))).sort((a, b) => a.number - b.number);
+const parts = JSON.parse(readFileSync("content/physiology/parts.json", "utf8"));
+const terms = JSON.parse(readFileSync("content/physiology/terms.json", "utf8"));
+const chapterBy = (n) => chapters.find((c) => c.number === n) || (() => { throw new Error(`No physiology chapter ${n}`); })();
+for (const e of episodes) e.chapters = num(e.physiology).map(chapterBy);
+for (const c of chapters) {
+  c.episodes = episodes.filter((e) => e.chapters.includes(c)).sort((a, b) => a.chapters.indexOf(c) - b.chapters.indexOf(c) || b.number - a.number);
+  const kp = c.body.match(/## Key points\n([\s\S]*?)(?=\n## |$)/);
+  c.points = kp ? kp[1].split("\n").filter((l) => /^- /.test(l)).map((l) => l.slice(2)) : [];
+}
+/* Link the first mention of each physiology term in an episode essay to its chapter (content/physiology/terms.json). */
+function linkTerms(html, max = 10) {
+  const done = new Set(); let skip = 0;
+  return html.split(/(<[^>]+>)/).map((t) => {
+    if (t[0] === "<") { if (/^<(a|h\d|summary)\b/.test(t)) skip++; else if (/^<\/(a|h\d|summary)>/.test(t)) skip--; return t; }
+    if (skip || !t.trim()) return t;
+    const hits = [];
+    for (const [re, n] of terms) {
+      if (done.has(n)) continue;
+      const m = t.match(new RegExp(`(?<![\\w-])(?:${re})(?![\\w-])`, /[A-Z]/.test(re) ? "" : "i"));
+      if (m && !hits.some((h) => h.n === n || (m.index < h.at + h.s.length && h.at < m.index + m[0].length))) hits.push({ n, at: m.index, s: m[0] });
+    }
+    const keep = hits.sort((a, b) => a.at - b.at).slice(0, max - done.size);
+    keep.forEach((h) => done.add(h.n));
+    return keep.reverse().reduce((s, h) => { const c = chapterBy(h.n); return `${s.slice(0, h.at)}<a class="phys" href="../physiology/${c.slug}.html" title="Physiology: ${c.title}">${h.s}</a>${s.slice(h.at + h.s.length)}`; }, t);
+  }).join("");
+}
+/* Turn "Chapter 19", "Chapters 8 and 9" and "Part 9" into links, outside the reference list (where chapter numbers belong to other books). */
+function linkChapterRefs(html) {
+  return html.replace(/\bChapters? \d+(?:(?:, | and | to |, and )\d+)*/g, (m) => m.replace(/(Chapter )?(\d+)/g, (x, w, n) => `<a href="${chapterBy(+n).slug}.html">${w || ""}${n}</a>`))
+    .replace(/\bPart (\d+)\b/g, '<a href="index.html#part-$1">Part $1</a>');
+}
 const topics = JSON.parse(readFileSync("content/topics.json", "utf8"));
 const fmtDate = (d) => d.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+
+const topicChapters = (eps) => { const n = new Map(); for (const e of eps) for (const c of e.chapters) n.set(c, (n.get(c) || 0) + 1); return [...n].sort((a, b) => b[1] - a[1] || a[0].number - b[0].number).slice(0, 8).map(([c]) => c); };
 
 /* ---------- layout ---------- */
 const mark = `<svg viewBox="0 0 40 22" aria-hidden="true"><path d="M0,14 L8,14 L11,13 L15,14 L17,17 L19,3 L22,19 L24,14 L32,14 L35,11 L38,14 L40,14" fill="none" stroke="#D9262E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
@@ -136,6 +212,7 @@ function page({ title, desc, path, nav, body, depth = 0 }) {
   <nav class="nav" aria-label="Main">
     ${link("episodes/index.html", "Episodes", "episodes")}
     ${link("learn.html", "Learn", "learn")}
+    ${link("physiology/index.html", "Physiology", "physiology")}
     ${link("about.html", "About", "about")}
     <a href="${r}about.html#contact">Contact</a>
   </nav>
@@ -168,9 +245,16 @@ function episodeRow(e, r, full = false) {
   </li>`;
 }
 
+const chapterRow = (c, r) => `<li class="episode chapter" data-search="${esc([...c.body.matchAll(/^## (.*)$/gm)].map((m) => m[1]).join(" ")).replace(/"/g, "&quot;")}">
+    <span class="date">Chapter ${c.number}</span>
+    <div><h3><a href="${r}physiology/${c.slug}.html">${esc(c.title)}</a></h3><p class="desc">${inline(c.summary)}</p></div>
+  </li>`;
+const linkList = (items, href) => `<ul class="side-links">${items.map((x) => `<li><a href="${href(x)}">${esc(x.title)}</a></li>`).join("")}</ul>`;
+
 /* ---------- pages ---------- */
 rmSync("dist", { recursive: true, force: true });
 mkdirSync("dist/episodes", { recursive: true });
+mkdirSync("dist/physiology", { recursive: true });
 cpSync("assets", "dist/assets", { recursive: true });
 cpSync("data", "dist/data", { recursive: true });
 
@@ -204,6 +288,12 @@ writeFileSync("dist/index.html", page({
   <div class="section-head"><h2>Read what you heard</h2><a href="learn.html">Browse by topic</a></div>
   <p>Every episode has a written page: the essay, chapter markers, key takeaways, the references we used, and a short set of questions with the reasoning behind each answer. Start with a topic below.</p>
   <ul class="topics">${topics.map((t) => `<li class="topic"><h3><a href="learn.html#${t.id}">${esc(t.name)}</a></h3><p>${esc(t.blurb)}</p><span class="status">${((n) => `${n} episode${n === 1 ? "" : "s"}`)(episodes.filter((e) => e.topic === t.name).length)}</span></li>`).join("")}</ul>
+</div></section>
+
+<section><div class="wrap">
+  <div class="section-head"><h2>The physiology underneath</h2><a href="physiology/index.html">All ${chapters.length} chapters</a></div>
+  <p>The Physiology Companion explains why the patient behaves the way they do, so that when the case doesn't match the protocol you can still reason your way through it. Every chapter opens with a case and ends with viva questions and model answers. Episodes link to the physiology behind them, and chapters link back to the episodes.</p>
+  <ul class="topics">${parts.map((p) => `<li class="topic"><h3><a href="physiology/index.html#part-${p.number}">${esc(p.name)}</a></h3><span class="status">${((n) => `${n} chapters`)(chapters.filter((c) => +c.part === p.number).length)}</span></li>`).join("")}</ul>
 </div></section>`,
 }));
 
@@ -239,10 +329,11 @@ for (const e of episodes) {
   <div class="player-slot"></div>
 </div></header>
 <div class="wrap ep-body">
-  <div class="note">${md(e.body.replace(/## Key takeaways\n[\s\S]*?(?=\n## |$)/, ""))}</div>
+  <div class="note">${((b) => { const k = b.search(/^(::: chapters|## Questions|## References)/m); return k < 0 ? linkTerms(md(b)) : linkTerms(md(b.slice(0, k))) + md(b.slice(k)); })(e.body.replace(/## Key takeaways\n[\s\S]*?(?=\n## |$)/, ""))}</div>
   <aside class="ep-side">
     <h3>Key takeaways</h3>
     <ul class="takeaways">${e.takeaways.map((t) => `<li>${inline(t)}</li>`).join("")}</ul>
+    ${e.chapters.length ? `<h3>The physiology behind it</h3>${linkList(e.chapters, (c) => `../physiology/${c.slug}.html`)}` : ""}
   </aside>
 </div>
 <nav class="wrap ep-nav" aria-label="Episode navigation">
@@ -253,13 +344,60 @@ for (const e of episodes) {
   }));
 }
 
+// Physiology chapters
+for (const [idx, c] of chapters.entries()) {
+  const prev = chapters[idx - 1], next = chapters[idx + 1], part = parts.find((p) => p.number === +c.part);
+  const [main, refs] = c.body.replace(/## Key points\n[\s\S]*?(?=\n## |$)/, "").split(/^(?=## References$)/m);
+  writeFileSync(`dist/physiology/${c.slug}.html`, page({
+    title: `${c.title} | Cardiac Output physiology`, desc: c.summary.slice(0, 160),
+    path: `physiology/${c.slug}.html`, nav: "physiology", depth: 1,
+    body: `<article class="ep">
+<header class="ep-head"><div class="wrap">
+  <p class="meta"><a href="index.html#part-${part.number}">${esc(part.name)}</a> · Chapter ${c.number}</p>
+  <h1>${esc(c.title)}</h1>
+  <p class="lede">${inline(c.summary)}</p>
+</div></header>
+<div class="wrap ep-body">
+  <div class="note">${linkChapterRefs(md(main))}
+${md(refs || "")}</div>
+  <aside class="ep-side">
+    <h3>Key points</h3>
+    <ul class="takeaways">${c.points.map((t) => `<li>${inline(t)}</li>`).join("")}</ul>
+    ${c.episodes.length ? `<h3>Hear it on the podcast</h3>${linkList(c.episodes.slice(0, 5), (e) => `../episodes/${e.slug}.html`)}` : ""}
+  </aside>
+</div>
+${c.episodes.length ? `<section class="wrap related"><h2>Hear it on the podcast</h2><ul class="episodes">${c.episodes.slice(0, 5).map((e) => episodeRow(e, "../")).join("")}</ul></section>` : ""}
+<nav class="wrap ep-nav" aria-label="Chapter navigation">
+  ${prev ? `<a href="${prev.slug}.html"><small>Chapter ${prev.number}</small><br>${esc(prev.title)}</a>` : "<span></span>"}
+  ${next ? `<a class="next" href="${next.slug}.html"><small>Chapter ${next.number}</small><br>${esc(next.title)}</a>` : "<span></span>"}
+</nav>
+</article>`,
+  }));
+}
+
+// Physiology contents
+writeFileSync("dist/physiology/index.html", page({
+  title: "Physiology | Cardiac Output", desc: `The Physiology Companion: ${chapters.length} chapters on cardiovascular physiology for cardiothoracic anaesthesia and intensive care.`,
+  path: "physiology/", nav: "physiology", depth: 1,
+  body: `<section><div class="wrap">
+  <div class="section-head"><h2>The Physiology Companion <small>(${chapters.length} chapters)</small></h2></div>
+  <p>The podcast walks you through cases. These chapters explain why the patient behaves the way they do, so that when the case doesn't match the protocol you can still reason your way through it. They are written at the depth needed for the FRCA, FFICM and EDIC examinations, and for safe practice on a cardiothoracic unit.</p>
+  <p>Each chapter opens with a case, works up from first principles to the bedside, and ends with viva questions and model answers. It is educational material for healthcare professionals, not a clinical protocol: local guidelines and the consultant on call come first.</p>
+  <details class="chapters"><summary>Which chapters for which exam?</summary><div class="note wide">${linkChapterRefs(md(readFileSync("content/physiology/exams.md", "utf8")))}</div></details>
+  <details class="chapters"><summary>Abbreviations</summary><div class="note wide">${md(readFileSync("content/physiology/abbreviations.md", "utf8"))}</div></details>
+  <div class="toolbar"><input type="search" data-filter placeholder="Search chapters, e.g. afterload, Starling, tamponade" aria-label="Search chapters"></div>
+  <div data-episode-list>${parts.map((p) => `<div class="part" id="part-${p.number}" data-filter-group><h3>Part ${p.number}. ${esc(p.name)}</h3>
+  <ul class="episodes">${chapters.filter((c) => +c.part === p.number).map((c) => chapterRow(c, "../")).join("")}</ul></div>`).join("")}</div>
+</div></section>`,
+}));
+
 // Learn
 writeFileSync("dist/learn.html", page({
   title: "Learn — Cardiac Output", desc: "Episodes grouped by topic, with essays, references and questions for each.",
   path: "learn.html", nav: "learn",
   body: `<section><div class="wrap">
   <h2>Learn</h2>
-  <p>The catalogue arranged by topic rather than by date. Each episode page carries the essay, chapters, key takeaways, references and a handful of questions with their reasoning. Companion pairs (the theatre half and the unit half of a subject) sit together.</p>
+  <p>The catalogue arranged by topic rather than by date. Each episode page carries the essay, chapters, key takeaways, references and a handful of questions with their reasoning. Companion pairs (the theatre half and the unit half of a subject) sit together, and each topic lists the <a href="physiology/index.html">physiology chapters</a> behind it.</p>
   <ul class="topics">${topics.map((t) => `<li class="topic"><h3><a href="#${t.id}">${esc(t.name)}</a></h3><p>${esc(t.blurb)}</p></li>`).join("")}</ul>
 </div></section>
 ${topics.map((t) => { const eps = episodes.filter((e) => e.topic === t.name).sort((a, b) => a.number - b.number); return `
@@ -267,6 +405,7 @@ ${topics.map((t) => { const eps = episodes.filter((e) => e.topic === t.name).sor
   <h2>${esc(t.name)}</h2>
   <p>${esc(t.intro || t.blurb)}</p>
   <ul class="episodes">${eps.map((e) => episodeRow(e, "")).join("")}</ul>
+  ${((cs) => cs.length ? `<h3 class="topic-phys">The physiology behind it</h3><ul class="chips">${cs.map((c) => `<li><a href="physiology/${c.slug}.html">${esc(c.title)}</a></li>`).join("")}</ul>` : "")(topicChapters(eps))}
 </div></section>`; }).join("")}`,
 }));
 
@@ -279,4 +418,4 @@ writeFileSync("dist/about.html", page({
 
 // Search index for client-side filtering
 writeFileSync("dist/data/index.json", JSON.stringify(episodes.map((e) => ({ title: e.title, slug: e.slug, topic: e.topic, summary: e.summary, takeaways: e.takeaways, podbean: e.podbean, date: e.date }))));
-console.log(`Built ${episodes.length} episodes → dist/`);
+console.log(`Built ${episodes.length} episodes and ${chapters.length} physiology chapters → dist/`);

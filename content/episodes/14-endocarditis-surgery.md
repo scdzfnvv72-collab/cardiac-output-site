@@ -6,6 +6,7 @@ duration: 19
 topic: Valves and structural heart
 series: Endocarditis, theatre half
 podbean: https://cardiacoutput.podbean.com/e/endocarditis-surgery-timing-bleeding-and-vasoplegia/
+physiology: 39, 23, 41, 14
 summary: More than half of endocarditis patients meet surgical criteria. The twenty-four hours that make the operation survivable, 16S PCR on the valve, and treating the cofactor not the drug.
 ---
 Last episode we diagnosed endocarditis. This one operates, and it opens on the number that reframes the whole disease: more than half of patients with endocarditis will meet the criteria for cardiac surgery.

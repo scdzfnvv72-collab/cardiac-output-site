@@ -5,6 +5,7 @@ date: 2026-09-25
 duration: 20
 topic: Arrhythmias
 podbean: https://cardiacoutput.podbean.com/e/af-on-the-unit-fix-the-physiology-first/
+physiology: 15, 20, 57, 12
 summary: Amiodarone is the commonest wrong answer, not because it's wrong but because of where it sits in the order. Substrate and trigger, the four strands of management, the drugs we avoid and why, anticoagulation with its bypass-specific trap, and the cardioversion anaesthetic the examiners said was done worst.
 ---
 Eight o'clock ward round, day two after a coronary artery bypass, and the monitor shows atrial fibrillation at a hundred and fifty. Calum's answer is amiodarone, and that is the single most common wrong answer on the unit. Not because amiodarone is wrong, but because of where it sits in the order.

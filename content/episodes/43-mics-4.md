@@ -6,6 +6,7 @@ duration: 14
 topic: Minimally invasive cardiac surgery
 series: Minimally invasive cardiac surgery, part 4 of 4
 podbean: https://cardiacoutput.podbean.com/e/minimally-invasive-cardiac-surgery-part-4-after-the-operation/
+physiology: 21, 16, 9
 summary: Two days after an endoscopic mitral repair, one lung is white and the other is clear. Hidden bleeding, arrest and the bedside saw, pacing, nerve injury, unilateral pulmonary oedema, and the honest evidence on blocks.
 ---
 A fit twenty-four-year-old, two days after an endoscopic mitral repair. He was extubated on day one. Now he's on a hundred per cent oxygen and working hard, and the right lung, the one that was deflated, is almost white. The left lung is clear.

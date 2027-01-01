@@ -6,6 +6,7 @@ duration: 17
 topic: Minimally invasive cardiac surgery
 series: Minimally invasive cardiac surgery, part 2 of 4
 podbean: https://cardiacoutput.podbean.com/e/minimally-invasive-cardiac-surgery-part-2-the-mini-mitral-and-the-robot/
+physiology: 24, 27, 30
 summary: "Timeout. Tell me what I'm fixing." The TOE report a surgeon needs before a mini mitral, how the repair is done and how it changes to avoid SAM, the robot, and the anaesthetist's neck cannula.
 ---
 The patient's draped, the neck cannula is in and the TOE is done. Then the surgeon puts the knife down, turns round and says: "Timeout. Tell me what I'm fixing." They already know it's severe mitral regurgitation. What they want is everything that will change what they do over the next three hours.

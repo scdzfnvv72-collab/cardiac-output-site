@@ -6,6 +6,7 @@ duration: 18
 topic: Mechanical circulatory support
 series: Heart failure, ICU half
 podbean: https://cardiacoutput.podbean.com/e/mechanical-circulatory-support-in-icu-cardiac-output-va-ecmo-and-vads/
+physiology: 43, 44, 42, 32, 39
 summary: Low cardiac output as a clinical diagnosis, the PA catheter, and one habit for every support device: find the cannulas and follow the blood.
 ---
 It's the middle of the night, again. Your post-op cardiac patient looks awful, and the nurse says the cardiac output's low. Do you reach for a number, or do you look at the patient?

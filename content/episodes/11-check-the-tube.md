@@ -5,6 +5,7 @@ date: 2026-08-12
 duration: 15
 topic: Cardiopulmonary bypass and theatre
 podbean: https://cardiacoutput.podbean.com/e/check-the-tube-then-check-it-again/
+physiology: 53, 36
 summary: One-lung ventilation as it's done now, the difficult double-lumen tube, the shared airway, and why high airway pressures off bypass should make you think anaphylaxis.
 ---
 We've spent this series on pumps and valves and circuits. Today it's the airway, and the lung you're deliberately collapsing: one-lung ventilation, the difficult double-lumen tube, the shared airway, and a couple of scenarios that will catch you out badly if you haven't thought about them first.

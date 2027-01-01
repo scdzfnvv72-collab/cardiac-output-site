@@ -6,6 +6,7 @@ duration: 21
 topic: Bleeding and haemostasis
 series: Bleeding week, unit half
 podbean: https://cardiacoutput.podbean.com/e/bleeding-after-cardiac-surgery-products-tegs-and-hit/
+physiology: 41, 21
 summary: Resternotomy and what it costs, FFP versus Octaplex, cryo versus fibrinogen concentrate, an unfashionable view on the TEG, and HIT taken well past "send a screen".
 ---
 Two in the morning, day zero after cardiac surgery. The chest drains have been filling steadily for an hour, the nurse is looking at you, and the surgical registrar is on the phone. Your instinct is to send a TEG and wait for it to tell you what to do, and that instinct, the one we are all taught, may be exactly what harms this patient.

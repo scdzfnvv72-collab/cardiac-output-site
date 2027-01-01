@@ -6,6 +6,7 @@ duration: 21
 topic: Aortic emergencies
 series: Aorta, theatre half
 podbean: https://cardiacoutput.podbean.com/e/you-cant-clamp-a-torn-aorta-dhca-explained/
+physiology: 29, 51, 37
 summary: Cooling to 18°C, why your art line goes on the left, the temperature probe that lies, and an echo walkthrough of the aortic root that decides the operation.
 ---
 Your patient has an acute type A dissection, so the ascending aorta is torn. To do cardiac surgery you need to cannulate the aorta and cross-clamp it, but the ascending aorta is both dissected and the thing you're about to operate on. So you can't cannulate it, and you can't clamp it. What do you do?

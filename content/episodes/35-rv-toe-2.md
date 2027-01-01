@@ -6,6 +6,7 @@ duration: 14
 topic: Echocardiography
 series: Right ventricle on TOE, part 2 of 2
 podbean: https://cardiacoutput.podbean.com/e/the-right-ventricle-part-2-function-and-congestion/
+physiology: 19, 51, 54
 summary: TAPSE says failing, fractional area change says fine. Which right ventricular measures to trust on TOE, why bypass changes them, and how hepatic, portal and renal Doppler show you congestion.
 ---
 After a straightforward valve operation, TAPSE is twelve millimetres, well under the transthoracic normal. But the fractional area change is 40 per cent, the 3D ejection fraction is 48 per cent, and the lactate is falling. Which number is lying?

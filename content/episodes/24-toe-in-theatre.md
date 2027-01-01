@@ -6,6 +6,7 @@ duration: 15
 topic: Echocardiography
 series: Echo foundations, part 2 of 2
 podbean: https://cardiacoutput.podbean.com/e/toe-in-theatre-the-probe-earns-its-keep/
+physiology: 48, 49, 17, 56
 summary: The probe can hurt people, which is why the case for putting it in nearly everyone has to be made properly. Ejection fraction three ways, the right ventricle by eye and trend, predicting SAM before it happens, and the views nobody else in the room can give the surgeon.
 ---
 Last episode we put a probe on the chest. This one goes down the oesophagus, and it starts somewhere uncomfortable. Inserting a transoesophageal probe is something we do to a patient that can cause them significant harm. Maybe once a year, sometimes more, a patient comes to harm because an anaesthetist put a probe down. We do a great many of these, so it is not unreasonable to think we sometimes cause damage and never find out. Sometimes the injury is severe: an oesophageal tear, upper gastrointestinal bleeding. Severe harm runs at roughly one in two thousand, from a UK audit by the Association of Cardiothoracic Anaesthetists, with female sex, steroid use and a low body mass index as risk factors. All observational, so hold it loosely.

@@ -5,6 +5,7 @@ date: 2026-11-10
 duration: 14
 topic: Thoracic anaesthesia
 podbean: https://cardiacoutput.podbean.com/e/thoracic-regional-anaesthesia-getting-the-paravertebral-right/
+physiology: 53
 summary: Everyone says the paravertebral space is a wedge. It's a continuous channel with pouches between the ribs, and that decides whether your block works. Serratus, erector spinae, paravertebral and epidural for thoracic surgery.
 ---
 Ask anyone in an exam what shape the paravertebral space is and they'll say a wedge. Look at a CT scan, or a cadaver with dye in it, and it's something else: a continuous channel beside the vertebral bodies, with pouches sticking out between the ribs. Put your local anaesthetic in the channel and it spreads over several levels. Put it in a pouch and you've done an intercostal block.

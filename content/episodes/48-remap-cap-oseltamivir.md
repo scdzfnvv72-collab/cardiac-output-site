@@ -6,6 +6,7 @@ duration: 20
 topic: ECMO
 series: Journal club
 podbean: https://cardiacoutput.podbean.com/e/journal-club-oseltamivir-in-critically-ill-influenza-remap-cap/
+physiology: 43
 summary: Every influenza referral for ECMO arrives on oseltamivir. The first randomised trial in critical illness found no benefit and a signal of harm. What REMAP-CAP showed, what it can't tell us, and what to say on the next call.
 ---
 Every influenza referral for ECMO comes with the same line in the handover: on oseltamivir. Now the first randomised trial of oseltamivir in critically ill patients has been published in *The Lancet*, and it found no benefit. Ninety-day mortality was 14% with no antiviral and about 20% with oseltamivir.

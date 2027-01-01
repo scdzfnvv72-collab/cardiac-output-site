@@ -6,6 +6,7 @@ duration: 18
 topic: Aortic emergencies
 series: Aorta, ICU half
 podbean: https://cardiacoutput.podbean.com/e/think-aorta-hypertensive-emergencies-and-dissection/
+physiology: 28, 7, 57
 summary: Emergency versus urgency hangs on organ damage, not the number. Why type A dissections get sent home, and anti-impulse therapy done properly.
 ---
 A thirty-five-year-old with chest pain, a bit sweaty, a bit anxious, and a blood pressure that's frankly high. In a lot of departments that patient gets a troponin, a D-dimer, possibly a label of anxiety, and goes home. If that pain was an acute type A dissection, they are not going to get better.

@@ -5,6 +5,7 @@ date: 2026-12-18
 duration: 18
 topic: Perioperative medicine
 podbean: https://cardiacoutput.podbean.com/e/cardiac-surgery-associated-acute-kidney-injury/
+physiology: 54, 51, 37, 9
 summary: A fifth of the cardiac output, and part of it still lives close to hypoxia. Why bypass injures the kidney, why creatinine is late, which biomarkers help, and what actually prevents it.
 ---
 One organ gets a fifth of the cardiac output, more blood per gram than almost anything else in the body. And yet part of it lives so close to hypoxia that a long bypass run can tip it over. Which organ, and why?

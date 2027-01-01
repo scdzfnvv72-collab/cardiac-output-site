@@ -52,7 +52,8 @@ if (filter) {
   const rows = [...document.querySelectorAll("[data-episode-list] .episode")];
   filter.addEventListener("input", () => {
     const q = filter.value.trim().toLowerCase();
-    rows.forEach((r) => { r.hidden = q && !r.textContent.toLowerCase().includes(q); });
+    rows.forEach((r) => { r.hidden = q && !(r.textContent + " " + (r.dataset.search || "")).toLowerCase().includes(q); });
+    document.querySelectorAll("[data-filter-group]").forEach((g) => { g.hidden = !g.querySelector(".episode:not([hidden])"); });
   });
 }
 

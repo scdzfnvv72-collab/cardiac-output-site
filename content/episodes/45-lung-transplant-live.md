@@ -6,6 +6,7 @@ duration: 17
 topic: Heart and lung transplantation
 series: Live at CICM 2026
 podbean: https://cardiacoutput.podbean.com/e/live-at-cicm-iit-2026-new-lung-new-challenge-%e2%80%93-lung-transplant-care-in-icu/
+physiology: 45, 10, 11
 summary: Six in the morning, new lungs on VA-ECMO. What FiO2 do you set? Recorded live at the CICM Intensivists in Training Conference: the donor in your unit, oxygen as a drug, graft dysfunction, and the recipient who comes back years later.
 ---
 Six in the morning. A new set of lungs comes up from theatre on VA-ECMO, with nitric oxide, milrinone and rising noradrenaline. What FiO2 do you set?

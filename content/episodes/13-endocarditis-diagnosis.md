@@ -6,6 +6,7 @@ duration: 18
 topic: Valves and structural heart
 series: Endocarditis, diagnosis half
 podbean: https://cardiacoutput.podbean.com/e/endocarditis-for-residents-cultures-criteria-and-echo/
+physiology: 23, 24, 27
 summary: Why the classical signs have vanished, the two-hit pathophysiology, blood cultures done badly, who must have a TOE, and what gets mistaken for endocarditis.
 ---
 Cast your mind back to medical school. You were taught to examine a patient starting at the hands, looking for splinter haemorrhages, Osler's nodes and Janeway lesions. When did you last actually see any of them?

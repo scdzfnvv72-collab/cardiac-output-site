@@ -6,6 +6,7 @@ duration: 27
 topic: Heart and lung transplantation
 series: Transplant, theatre half
 podbean: https://cardiacoutput.podbean.com/e/heart-and-lung-transplants-the-twelve-hours-in-theatre/
+physiology: 45, 19, 33, 10
 summary: From the listing call to the handover on the unit — lines, the extreme high-risk lung induction, VA-ECMO over bypass, and the written escalation ladder for coming off.
 ---
 The phone goes at eleven at night. There's a donor heart, and it's coming here. In a few hours that organ is going into a patient who is, right now, sitting on a ward waiting for you.

@@ -1,0 +1,46 @@
+[
+  {
+    "number": 1,
+    "name": "Foundations"
+  },
+  {
+    "number": 2,
+    "name": "The circulation"
+  },
+  {
+    "number": 3,
+    "name": "Electrophysiology"
+  },
+  {
+    "number": 4,
+    "name": "The chambers"
+  },
+  {
+    "number": 5,
+    "name": "The valves"
+  },
+  {
+    "number": 6,
+    "name": "The aorta"
+  },
+  {
+    "number": 7,
+    "name": "Disease states"
+  },
+  {
+    "number": 8,
+    "name": "The perioperative heart"
+  },
+  {
+    "number": 9,
+    "name": "Machines"
+  },
+  {
+    "number": 10,
+    "name": "Measurement"
+  },
+  {
+    "number": 11,
+    "name": "Integrated and regional physiology"
+  }
+]

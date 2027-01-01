@@ -5,6 +5,7 @@ date: 2026-08-13
 duration: 16
 topic: ECMO
 podbean: https://cardiacoutput.podbean.com/e/what-would-you-do-cognitive-bias-in-ecmo-decisions/
+physiology: 43, 41
 summary: Four invented scenarios, each with more than one defensible answer, and in every one a cognitive bias quietly doing the deciding.
 ---
 > Every case in this episode is completely fictitious. The scenarios are teaching constructs, invented to illustrate patterns of clinical reasoning. No case describes a real patient.

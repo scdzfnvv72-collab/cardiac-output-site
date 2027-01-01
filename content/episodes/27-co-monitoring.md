@@ -5,6 +5,7 @@ date: 2026-10-02
 duration: 19
 topic: Haemodynamics and the failing heart
 podbean: https://cardiacoutput.podbean.com/e/cardiac-output-monitoring-believe-the-patient/
+physiology: 47, 46, 8, 11
 summary: The cardiac index is a healthy 3.2, the lactate is 6 and the feet are cold. How every cardiac output monitor works, from the pulmonary artery catheter to the LVAD console, and where each one fools you.
 ---
 Day one after mitral valve surgery. The monitor says the cardiac index is a healthy three point two. The lactate is six, the feet are cold and the urine has stopped. One of those numbers is lying, and it isn't the lactate.

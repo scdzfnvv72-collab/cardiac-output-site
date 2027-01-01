@@ -5,6 +5,7 @@ date: 2026-09-27
 duration: 19
 topic: Cardiopulmonary bypass and theatre
 podbean: https://cardiacoutput.podbean.com/e/cardioplegia-stopping-the-heart-safely/
+physiology: 38, 13, 6, 31
 summary: Electrical activity creeping back during the cross-clamp is the anaesthetist's problem too. Why cardioplegia exists, what's in the bag, antegrade versus retrograde, the seven complications, del Nido and Custodiol, and Laplace's law as the reason we vent.
 ---
 Forty minutes into an aortic valve replacement, the cross-clamp is on and the heart is arrested. Then a little electrical activity starts creeping back on the ECG. What do you do? Tell the surgeon, out loud, straight away, because that heart is waking up while it is still ischaemic. The anaesthetist is part of myocardial protection, even though the solution runs through the perfusionist's pump.

@@ -6,6 +6,7 @@ duration: 12
 topic: Echocardiography
 series: Aortic valve on TOE, part 1 of 2
 podbean: https://cardiacoutput.podbean.com/e/the-aortic-valve-part-1-anatomy-measurement-and-bicuspid/
+physiology: 22, 23, 49, 28
 summary: One annulus, two numbers: 23 mm on 2D and 27 mm on 3D, and the surgeon is sizing a valve. Aortic root anatomy, the TOE views, measuring through the true centre of the root, and the bicuspid valve.
 ---
 Two numbers for the same aortic annulus: 23 mm on the 2D long-axis view, 27 mm on the 3D reconstruction, and the surgeon is sizing a valve. Neither number is wrong.
