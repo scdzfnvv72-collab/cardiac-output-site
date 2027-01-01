@@ -359,6 +359,7 @@ for (const [idx, c] of chapters.entries()) {
 </div></header>
 <div class="wrap ep-body">
   <div class="note">${linkChapterRefs(md(main))}
+<p class="callout report">This chapter is for education, not clinical guidance. It has been reviewed, but mistakes can slip through. <a href="../about.html?${new URLSearchParams({ type: "Correction", topic: `Physiology chapter ${c.number}: ${c.title}` }).toString().replace(/&/g, "&amp;")}#contact">Report an error</a></p>
 ${md(refs || "")}</div>
   <aside class="ep-side">
     <h3>Key points</h3>

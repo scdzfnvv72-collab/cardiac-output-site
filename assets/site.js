@@ -84,6 +84,11 @@ if (filter) {
 const form = document.querySelector("form.contact");
 if (form) {
   const status = form.querySelector(".form-status");
+  // Links such as about.html?type=Correction&topic=... fill in the form, e.g. "Report an error" on physiology chapters
+  const preset = new URLSearchParams(location.search);
+  const type = form.elements.type, wanted = preset.get("type");
+  if ([...type.options].some((o) => o.value === wanted)) type.value = wanted;
+  if (preset.get("topic")) form.elements.topic.value = preset.get("topic");
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     const data = new FormData(form);
