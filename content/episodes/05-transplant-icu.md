@@ -51,7 +51,7 @@ Paced at 110, because a fixed stroke volume makes cardiac output almost entirely
 - Everything after a heart or lung transplant comes back to the right ventricle, and RV failure arrives fast enough that you have to be ahead of it
 - Ventilate for the RV: low intrathoracic pressures but normocarbia, normoxia and a normal pH
 - Lung transplants come out on VA-ECMO because the cannulas are already there, but a long run risks the bronchial anastomosis
-- Two arterial lines, always: the radiofemoral difference distinguishes vasoplegia from low output and can spare someone an unnecessary cannulation
+- Two arterial lines, always: the radiofemoral difference shows when the radial pressure is falsely low, but output still needs assessing separately
 - If it's been anything other than straightforward, leave the chest open
 - Filter early, with much softer criteria than a general ICU, because overload and acidosis tip the RV over
 - Low-dose adrenaline on VA-ECMO keeps the heart ejecting so the pulmonary circulation doesn't go stagnant
@@ -66,7 +66,7 @@ R: Denervation removes the sympathetic chronotropic response; catecholamines sti
 
 Q: A heart transplant recipient has a damped, low radial arterial trace and rising noradrenaline. What should you do before calling for VA-ECMO?
 A: Site a femoral arterial line and compare.
-R: A wide radiofemoral difference after bypass means peripheral vasoconstriction or vasoplegia, not low output. Treating a falsely low radial pressure as cardiogenic shock has led to unnecessary cannulation. Two arterial lines, always, in these patients.
+R: A wide radiofemoral difference means the radial pressure is falsely low. Treat the femoral pressure as the true one, then assess output separately with echo, PA catheter data, lactate and urine output. A gradient does not exclude low output. Treating a falsely low radial pressure as cardiogenic shock has led to unnecessary cannulation. Two arterial lines, always, in these patients.
 
 Q: Why does hypercapnia matter more in a transplanted lung than in a general ICU patient?
 A: Because a rising CO₂ causes pulmonary vasoconstriction, raising RV afterload in a ventricle that is already marginal after a long operation and reperfusion.

@@ -15,7 +15,7 @@ The intensive care half of the bleeding week: resternotomy, blood products, poin
 
 ## Going back
 
-Resternotomy for bleeding happens perhaps a couple of times a week, and once a patient needs a second procedure the odds of a poor outcome climb sharply: more red cells, more acute kidney injury and filtration, prolonged intubation, tracheostomy and a longer stay. Some of that is confounding, but the UK audit data is clear enough. Which makes prevention one of the real jobs of the cardiac anaesthetist: stop the dual antiplatelets a week or two beforehand, insist on a proper period of haemostasis at the end of the case, and don't let surgeons close wet chests. If they still aren't dry, encourage the surgeon to leave the chest open. That is a good decision, not a failure of the operation, and the conversation needs diplomacy.
+Resternotomy for bleeding happens perhaps a couple of times a week, and once a patient needs a second procedure the odds of a poor outcome climb sharply: more red cells, more acute kidney injury and filtration, prolonged intubation, tracheostomy and a longer stay. Some of that is confounding, but the UK audit data is clear enough. Which makes prevention one of the real jobs of the cardiac anaesthetist. Stop the P2Y12 inhibitor before elective surgery (ticagrelor at least 3 days, clopidogrel 5, prasugrel 7) and usually continue aspirin. After a recent stent or ACS, agree the plan with cardiology. Insist on a proper period of haemostasis at the end of the case, and don't let surgeons close wet chests. If they still aren't dry, encourage the surgeon to leave the chest open. That is a good decision, not a failure of the operation, and the conversation needs diplomacy.
 
 ## The products, in pairs
 
@@ -53,7 +53,7 @@ A rare, immune-mediated, severe drug reaction with antibodies against the platel
 
 ## Key takeaways
 - Going back to theatre for bleeding is a serious marker of poor outcome: more transfusion, more AKI, longer ventilation and longer stay
-- Prevention starts in theatre: stop dual antiplatelets, take a proper haemostatic pause, and never let a surgeon close a wet chest
+- Prevention starts before theatre: stop the P2Y12 inhibitor in time, usually continue aspirin, take a proper haemostatic pause, and never let a surgeon close a wet chest
 - If they still aren't dry, leaving the chest open is a good decision rather than a failure
 - FFP contains everything but at high volume; pushing it in fast can be very bad for the right ventricle
 - Octaplex is four-factor PCC, made up at the bedside, low volume and titratable; around 3,000 units reverses warfarin or a DOAC

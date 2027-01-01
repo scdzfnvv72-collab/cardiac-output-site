@@ -31,6 +31,8 @@ Hypovolaemia, with its hyperdynamic ventricle, end-systolic effacement and kissi
 
 The aortic valve replacement done for aortic stenosis. That hypertrophied ventricle now ejects vigorously through a brand-new valve, empties, and becomes profoundly hypovolaemic. The vasopressor requirement climbs, somebody quite reasonably asks for an echo to exclude tamponade, and the scan shows hypovolaemia instead. That is echo earning its keep: not confirming what you suspected, but telling you that you were looking at the wrong thing.
 
+Hypovolaemia is common here, but a transthoracic scan cannot exclude postoperative tamponade. Clot is often localised and posterior, the classic collapse may be absent, and dry drains may be blocked drains. If the patient does not respond to volume, get a TOE and call the surgeon.
+
 We finish on fluid responsiveness, with some honest context about why it matters less than it used to, the real pitfalls of the vena cava, and why lung ultrasound and venous congestion assessment tell you more than any single number.
 
 ::: chapters
@@ -65,7 +67,7 @@ We finish on fluid responsiveness, with some honest context about why it matters
 - Right ventricular failure is a dilated right ventricle squashing a small underfilled left one, with a displaced septum, usually obvious by eye
 - Tamponade shows diastolic collapse of the right atrium and right ventricle, with normal left ventricular size and function
 - Systolic anterior motion looks like a mitral problem but is haemodynamic: fill them and get the rate and inotropy down
-- After an aortic valve replacement for stenosis, expect the scan you ordered for tamponade to show you hypovolaemia
+- After an aortic valve replacement for stenosis, hypovolaemia is common, but a transthoracic scan does not rule out localised tamponade
 - Treat fluid responsiveness with humility: the vena cava has real pitfalls, and lung ultrasound and venous congestion assessment tell you more than any single number
 
 ## Questions
@@ -76,7 +78,7 @@ R: Both states leave the ventricle underloaded relative to its contractility. A 
 
 Q: Day one after an aortic valve replacement for severe aortic stenosis, the noradrenaline is climbing and the drains are dry. The echo is requested to exclude tamponade. What is the most likely finding, and why?
 A: Hypovolaemia. The hypertrophied, previously pressure-loaded ventricle now ejects unopposed through a normal-area valve, empties itself, and shows a small hyperdynamic cavity with kissing walls rather than the diastolic chamber collapse of tamponade.
-R: The obstruction that defined the ventricle's loading conditions has been removed. The correct response is volume, not a return to theatre, and the value of the scan is that it tells you that you were looking at the wrong diagnosis. Tamponade would show diastolic collapse of the right atrium and ventricle with preserved left ventricular size and function.
+R: The obstruction that defined the ventricle's loading conditions has been removed. Hypovolaemia is common here, but a transthoracic scan cannot exclude postoperative tamponade. Clot is often localised and posterior, the classic collapse may be absent, and dry drains may be blocked drains. If the patient does not respond to volume, get a TOE and call the surgeon. Tamponade would show diastolic collapse of the right atrium and ventricle with preserved left ventricular size and function.
 
 Q: Why is the subcostal window worth learning well before the others on a cardiothoracic unit?
 A: Because it works when the parasternal and apical windows don't: it is unaffected by positive-pressure ventilation, chest drains, sternal dressings and hyperinflated lungs, it is the best view for a pericardial effusion, and it gives you the inferior vena cava from the same position.
