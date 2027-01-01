@@ -46,6 +46,29 @@ document.addEventListener("click", async (e) => {
   p.play();
 });
 
+/* ---------- copy RSS link ---------- */
+// The links keep their href, so without JavaScript or clipboard access they still open the feed.
+const copyStatus = document.createElement("span");
+copyStatus.className = "visually-hidden";
+copyStatus.setAttribute("role", "status");
+document.body.append(copyStatus);
+document.querySelectorAll("[data-copy-link]").forEach((a) => {
+  const label = a.querySelector("[data-copy-label]");
+  const original = label.textContent;
+  let timer;
+  a.addEventListener("click", async (e) => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    try { await navigator.clipboard.writeText(a.href); }
+    catch (_) { location.href = a.href; return; }
+    if (a.classList.contains("btn")) a.style.minWidth = `${a.offsetWidth}px`;
+    label.textContent = "Link copied";
+    copyStatus.textContent = "RSS link copied";
+    clearTimeout(timer);
+    timer = setTimeout(() => { label.textContent = original; copyStatus.textContent = ""; }, 2500);
+  });
+});
+
 /* ---------- episode list filter ---------- */
 const filter = document.querySelector("[data-filter]");
 if (filter) {
