@@ -1,0 +1,9 @@
+{
+  // Tells Cloudflare to serve the built site. Without it, pull request previews fail.
+  "name": "cardiac-output-site",
+  "compatibility_date": "2026-09-26",
+  "assets": { "directory": "./dist" },
+  "workers_dev": true,
+  "preview_urls": true,
+  "observability": { "enabled": true }
+}

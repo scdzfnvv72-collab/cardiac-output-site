@@ -2,8 +2,8 @@
   {
     "id": "ecmo",
     "name": "ECMO",
-    "blurb": "Veno-venous and veno-arterial support: physiology, candidacy, the service, and the decisions that are harder than the cannulation.",
-    "intro": "Start with the physiology episode, then the service episode, then the decision-making one. The echo-for-ECMO material sits under Mechanical support."
+    "blurb": "Veno-venous and veno-arterial support: physiology, candidacy, the service, anticoagulation, ECPR, and the decisions that are harder than the cannulation.",
+    "intro": "Start with the physiology episode, then the service episode, then the decision-making one. ECPR and two journal clubs, on heparin and on oseltamivir, follow. The echo-for-ECMO material sits under Mechanical support."
   },
   {
     "id": "mechanical-support",
@@ -12,10 +12,16 @@
     "intro": "The unit view first, then the balloon pump in depth, then the two-part echo guide to every device."
   },
   {
+    "id": "haemodynamics",
+    "name": "Haemodynamics and the failing heart",
+    "blurb": "Cardiac output monitoring, the cardiomyopathies, and the primary PCI call: working out why the output is low before you treat it.",
+    "intro": "Start with monitoring, then the cardiomyopathies, then the cath lab. Devices sit under Mechanical circulatory support."
+  },
+  {
     "id": "bleeding",
     "name": "Bleeding and haemostasis",
-    "blurb": "Products, point-of-care tests, protamine, heparin resistance and HIT — the unit half and the theatre half.",
-    "intro": "Two companion episodes recorded in the same week, plus the ITACS journal club on anaemia before surgery."
+    "blurb": "Products, point-of-care tests, protamine, heparin resistance, HIT, anaemia and anticoagulants, from the clinic to the unit.",
+    "intro": "Two companion episodes recorded in the same week, the ITACS journal club on anaemia before surgery, and a haematology episode that runs from clinic to ICU."
   },
   {
     "id": "bypass",
@@ -24,10 +30,16 @@
     "intro": "The bypass episode underpins almost everything else in the catalogue."
   },
   {
+    "id": "mics",
+    "name": "Minimally invasive cardiac surgery",
+    "blurb": "The mini mitral, the robot, the mini aortic valve and the MIDCAB, from setting up the case to the complications on the unit.",
+    "intro": "A four-part series, best taken in order."
+  },
+  {
     "id": "valves",
     "name": "Valves and structural heart",
-    "blurb": "Aortic stenosis on the unit, TAVI in the cath lab, and endocarditis from diagnosis to theatre.",
-    "intro": "Each subject is a companion pair: the intensive care half and the theatre or cath-lab half."
+    "blurb": "Aortic stenosis on the unit, TAVI in the cath lab, endocarditis from diagnosis to theatre, and carcinoid heart disease.",
+    "intro": "Aortic stenosis and endocarditis are companion pairs: the intensive care half and the theatre or cath-lab half. Carcinoid covers both in one. Valve echo sits under Echocardiography."
   },
   {
     "id": "aorta",
@@ -38,14 +50,14 @@
   {
     "id": "transplant",
     "name": "Heart and lung transplantation",
-    "blurb": "The twelve hours in theatre and the first forty-eight on the unit.",
-    "intro": "Almost everything in both episodes comes back to the right ventricle."
+    "blurb": "The twelve hours in theatre, the first forty-eight on the unit, and lung transplant care for every ICU.",
+    "intro": "Start with the theatre and unit pair, where almost everything comes back to the right ventricle. The live episode from CICM 2026 adds the donor and the recipient who returns years later."
   },
   {
     "id": "echo",
     "name": "Echocardiography",
-    "blurb": "Transthoracic on the unit and transoesophageal in theatre: the views, the six patterns of shock, and how the probe earns its keep.",
-    "intro": "Two foundation episodes. The device-specific echo (balloon pumps, ECMO, VADs, the Impella) sits under Mechanical support."
+    "blurb": "Transthoracic on the unit and transoesophageal in theatre: the foundations, then the mitral valve, the right ventricle and the aortic valve in depth.",
+    "intro": "Two foundation episodes, then three two-part guides to TOE. The device-specific echo (balloon pumps, ECMO, VADs, the Impella) sits under Mechanical support."
   },
   {
     "id": "arrhythmias",
@@ -56,7 +68,19 @@
   {
     "id": "periop",
     "name": "Perioperative medicine",
-    "blurb": "The evidence that shapes what happens before induction and after emergence — GLP-1 agonists, aspiration, and what the national studies mean for cardiothoracic patients.",
-    "intro": "Journal club material that doesn't belong to a single organ system."
+    "blurb": "What happens before induction and after emergence: GLP-1 agonists and aspiration, and kidney injury after cardiac surgery.",
+    "intro": "Material that doesn't belong to a single operation or device."
+  },
+  {
+    "id": "thoracic",
+    "name": "Thoracic anaesthesia",
+    "blurb": "Regional anaesthesia for lung surgery: the paravertebral space as it really is, and which block to choose.",
+    "intro": "Blocks after a cardiac mini-thoracotomy are covered in part 4 of the minimally invasive series."
+  },
+  {
+    "id": "education",
+    "name": "Education and training",
+    "blurb": "Exams, portfolios and teaching now that artificial intelligence has made knowledge cheap.",
+    "intro": "For trainers as much as residents."
   }
 ]

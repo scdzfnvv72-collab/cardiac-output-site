@@ -203,7 +203,7 @@ writeFileSync("dist/index.html", page({
 <section><div class="wrap">
   <div class="section-head"><h2>Read what you heard</h2><a href="learn.html">Browse by topic</a></div>
   <p>Every episode has a written page: the essay, chapter markers, key takeaways, the references we used, and a short set of questions with the reasoning behind each answer. Start with a topic below.</p>
-  <ul class="topics">${topics.map((t) => `<li class="topic"><h3><a href="learn.html#${t.id}">${esc(t.name)}</a></h3><p>${esc(t.blurb)}</p><span class="status">${episodes.filter((e) => e.topic === t.name).length} episodes</span></li>`).join("")}</ul>
+  <ul class="topics">${topics.map((t) => `<li class="topic"><h3><a href="learn.html#${t.id}">${esc(t.name)}</a></h3><p>${esc(t.blurb)}</p><span class="status">${((n) => `${n} episode${n === 1 ? "" : "s"}`)(episodes.filter((e) => e.topic === t.name).length)}</span></li>`).join("")}</ul>
 </div></section>`,
 }));
 
