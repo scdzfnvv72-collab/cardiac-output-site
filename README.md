@@ -8,7 +8,7 @@ content/topics.json     the topic groupings shown on Learn and the home page
 content/physiology/*.md The Physiology Companion, one file per chapter, plus parts.json, terms.json, exams.md, abbreviations.md
 assets/physiology/      chapter diagrams
 templates/              about page and hero SVG
-assets/                 style.css, site.js, favicon; add mike.jpg, calum.jpg, og.jpg (1200×630)
+assets/                 style.css, site.js, favicon; host photos mike.jpg and calum.jpg; add og.jpg (1200×630)
 data/episodes.json      cached Podbean feed (audio URLs); refreshed by the GitHub Action
 scripts/fetch-episodes.mjs
 build.mjs               the whole build, ~200 lines, readable
@@ -92,5 +92,5 @@ Simplest: move the nameservers for **cardiacoutput.uk** to Cloudflare (Cloudflar
 
 - Cloudflare analytics token (`cfToken` in build.mjs)
 - Contact form endpoint (`formEndpoint` in assets/site.js); until then the form opens the visitor's mail client
-- Host photos and an `og.jpg` social image in `assets/`
+- An `og.jpg` social image in `assets/`
 - The essays are the published show notes; the questions were drafted from them and should be reviewed by you both before launch
