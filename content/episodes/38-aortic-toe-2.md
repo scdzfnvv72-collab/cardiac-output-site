@@ -6,6 +6,7 @@ duration: 19
 topic: Echocardiography
 series: Aortic valve on TOE, part 2 of 2
 podbean: https://cardiacoutput.podbean.com/e/the-aortic-valve-part-2-stenosis-regurgitation-and-lvot/
+physiology: 22, 23, 49, 30
 summary: In one study, more than half of patients with true severe aortic stenosis had a mean gradient under 40 after induction. Grading stenosis and regurgitation on TOE, endocarditis, and obstruction below the valve.
 ---
 "Severe aortic stenosis means a mean gradient over forty." Yet in one study of patients with true severe stenosis examined on TOE after induction, 54 per cent had a mean gradient under forty. General anaesthesia lowers the flow, and the gradient falls with it.

@@ -5,6 +5,7 @@ date: 2026-10-11
 duration: 18
 topic: Haemodynamics and the failing heart
 podbean: https://cardiacoutput.podbean.com/e/cardiomyopathy-look-before-you-squeeze/
+physiology: 30, 4, 18, 3
 summary: Fifty systolic after induction, and adrenaline makes it worse. Dilated, hypertrophic and restrictive cardiomyopathy, constriction as the curable mimic, and why the echo comes before the inotrope.
 ---
 A thirty-four-year-old for a hernia repair. After induction the pressure falls to fifty systolic, and the trainee reaches for adrenaline. The echo shows a thick septum, a tiny cavity and the mitral leaflet slapping into the outflow tract, and the pressure gets much worse.

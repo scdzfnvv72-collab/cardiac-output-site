@@ -6,6 +6,7 @@ duration: 18
 topic: Echocardiography
 series: Mitral valve on TOE, part 1 of 2
 podbean: https://cardiacoutput.podbean.com/e/the-mitral-valve-part-1-anatomy-views-and-mechanism/
+physiology: 24, 49
 summary: "Is it P2 or P3, and is the anterior leaflet involved?" The mitral apparatus, which segments you see in each TOE view, naming them with confidence, and describing why a valve leaks.
 ---
 The cross-clamp is on, the atrium is open, and the surgeon looks up over the drapes: "Is it P2 or P3, and is the anterior leaflet involved?" Everyone turns to the person with the TOE probe.

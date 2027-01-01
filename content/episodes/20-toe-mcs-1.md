@@ -6,6 +6,7 @@ duration: 17
 topic: Mechanical circulatory support
 series: TOE for mechanical support, part 1 of 2
 podbean: https://cardiacoutput.podbean.com/e/toe-for-mechanical-support-1-balloon-pumps-and-ecmo/
+physiology: 42, 43, 49
 summary: TOE is part of the device, not an investigation you order. Balloon pump contraindications and positioning, choosing the ECMO mode by mechanism, cannula positions, recirculation, and the complications that hide.
 ---
 We've spent a lot of this series on machines: balloon pumps, ECMO circuits, ventricular assist devices. This is about the tool that makes all three of them safe.

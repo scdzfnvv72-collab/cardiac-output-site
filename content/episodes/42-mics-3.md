@@ -6,6 +6,7 @@ duration: 13
 topic: Minimally invasive cardiac surgery
 series: Minimally invasive cardiac surgery, part 3 of 4
 podbean: https://cardiacoutput.podbean.com/e/minimally-invasive-cardiac-surgery-part-3-the-mini-aortic-valve-and-the-midcab/
+physiology: 22, 53, 6
 summary: An aorta on the wrong side of the sternum doesn't mean a full sternotomy. Mini-sternotomy or right thoracotomy for the aortic valve, stroke and the evidence, what the TOE adds, and the MIDCAB.
 ---
 A seventy-year-old with severe aortic stenosis. The surgeon wants to replace the valve through a four-centimetre cut in the right second intercostal space. But on the CT, the ascending aorta sits to the left of the sternum. That doesn't mean a full sternotomy. It means choosing a different small incision.

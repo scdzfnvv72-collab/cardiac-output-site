@@ -5,6 +5,7 @@ date: 2026-11-25
 duration: 18
 topic: ECMO
 podbean: https://cardiacoutput.podbean.com/e/ecpr-extracorporeal-cpr-for-refractory-cardiac-arrest/
+physiology: 43, 51, 31
 summary: Minute zero, a man collapses at a bus stop. Minute forty-five, he might still be going home. What ARREST, Prague and INCEPTION really show, who to select, the first hour on flow, and why the system matters most.
 ---
 Minute zero: a man collapses at a bus stop. Minute twenty: still in VF after three shocks. Minute forty-five: in a conventional resuscitation, his chance of walking out of hospital is now close to zero. In a well-run ECPR system, he might be going home.

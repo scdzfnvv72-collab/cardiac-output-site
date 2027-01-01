@@ -6,6 +6,7 @@ duration: 20
 topic: Bleeding and haemostasis
 series: Journal club
 podbean: https://cardiacoutput.podbean.com/e/journal-club-iron-before-cardiac-surgery-itacs/
+physiology: 11, 41
 summary: A haemoglobin of 118 and six weeks to go. ITACS read slowly, methods first — the changed primary outcome, the finding that isn't in the abstract, and what to do in clinic on Monday.
 ---
 Something different this episode. No 3am emergency, instead a pre-assessment clinic on a Tuesday afternoon, a woman booked for an aortic valve replacement in six weeks, and a haemoglobin of 118. Do you give her intravenous iron?

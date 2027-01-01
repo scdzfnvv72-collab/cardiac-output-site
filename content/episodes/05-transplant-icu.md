@@ -6,6 +6,7 @@ duration: 24
 topic: Heart and lung transplantation
 series: Transplant, ICU half
 podbean: https://cardiacoutput.podbean.com/e/heart-and-lung-transplants-the-first-48-hours-in-icu/
+physiology: 45, 19, 12, 16
 summary: Almost everything comes back to the right ventricle: how to ventilate for it, two arterial lines always, filtering early, and pacing a transplanted heart at 110.
 ---
 The operation is over. The new heart and lungs are in, and the patient has just arrived on the unit. This is where you actually earn your keep.

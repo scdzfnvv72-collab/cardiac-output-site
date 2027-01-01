@@ -19,6 +19,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
@@ -53,7 +54,7 @@ small, .meta { font-family: var(--display); font-size: .9rem; color: var(--slate
 .nav { display: flex; gap: 1.5rem; font-family: var(--display); font-size: .95rem; }
 .nav a { text-decoration: none; padding: .35rem 0; border-bottom: 2px solid transparent; }
 .nav a[aria-current="page"] { border-bottom-color: var(--arterial); }
-@media (max-width: 640px) { .nav { gap: 1rem; font-size: .9rem; } .brand span { display: none; } }
+@media (max-width: 640px) { .site-header .wrap { gap: .6rem; } .brand svg { width: 30px; } .nav { gap: .65rem; font-size: .82rem; } .brand span { display: none; } }
 
 /* Hero */
 .hero { background: linear-gradient(180deg, #142449 0%, var(--paper) 100%); padding: clamp(3rem, 8vw, 6rem) 0 0; }
@@ -153,7 +154,7 @@ form.contact textarea { min-height: 9rem; resize: vertical; }
 .player-slot { margin-top: 1rem; }
 .player-slot audio { width: 100%; }
 .ep-body { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 3rem; padding: 2.5rem 0; align-items: start; }
-@media (max-width: 900px) { .ep-body { grid-template-columns: 1fr; } .ep-side { order: -1; } }
+@media (max-width: 900px) { .ep-body { grid-template-columns: minmax(0, 1fr); } .ep-side { order: -1; } }
 .ep-side { border-left: 3px solid var(--arterial); padding-left: 1.1rem; }
 .ep-side h3 { margin-bottom: .5rem; }
 .takeaways { list-style: none; padding: 0; margin: 0; font-size: .98rem; }
@@ -187,3 +188,31 @@ details.chapters summary { font-family: var(--display); font-weight: 600; cursor
 .qa .reason { color: var(--slate); font-size: 1rem; }
 .qa .reason::before { content: "Why: "; font-family: var(--display); font-weight: 600; color: var(--arterial); }
 .episode .meta { margin: .3rem 0 0; font-size: .85rem; }
+
+/* ---------- Physiology chapters ---------- */
+.ep-head .lede { font-size: 1.2rem; margin: 0; }
+.scroll { overflow-x: auto; margin: 1.5rem 0; }
+.note table, .wide table { border-collapse: collapse; width: 100%; font-size: .98rem; line-height: 1.45; }
+.note th { font-family: var(--display); font-weight: 600; font-size: .9rem; text-align: left; color: var(--slate); }
+.note th, .note td { padding: .55rem 1rem .55rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; min-width: 6rem; }
+.note ol { padding-left: 1.4rem; }
+.note.wide { max-width: none; }
+.note sub { font-size: .75em; line-height: 0; }
+.equation { margin: 1.5rem 0; padding: 1rem; overflow-x: auto; background: var(--paper-deep); border-radius: var(--radius); font-size: 1.15rem; }
+.diagram { margin: 1.75rem 0; }
+.diagram .scroll { margin: 0; background: #fff; border-radius: var(--radius); }
+.diagram img { width: 100%; }
+.diagram figcaption { font-family: var(--display); font-size: .85rem; color: var(--slate); margin-top: .5rem; }
+@media (max-width: 640px) { .diagram img { width: 600px; max-width: none; } }
+.qa .hint { display: block; font-weight: 400; margin-top: .25rem; }
+.side-links { list-style: none; padding: 0; margin: 0; font-family: var(--display); font-size: .95rem; }
+.side-links li { padding: .4rem 0; }
+.takeaways + h3 { margin-top: 2rem; }
+a.phys { text-decoration-style: dotted; }
+.related { padding-top: 1rem; }
+.part { padding-top: 2rem; scroll-margin-top: 64px; }
+.part > h3 { font-size: 1.5rem; }
+.topic-phys { margin: 2rem 0 .75rem; font-size: 1.1rem; }
+.chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .5rem; font-family: var(--display); font-size: .9rem; }
+.chips a { display: block; padding: .35rem .75rem; border: 1px solid var(--rule); border-radius: var(--radius); text-decoration: none; }
+.chips a:hover { border-color: var(--arterial); }

@@ -6,6 +6,7 @@ duration: 18
 topic: Minimally invasive cardiac surgery
 series: Minimally invasive cardiac surgery, part 1 of 4
 podbean: https://cardiacoutput.podbean.com/e/minimally-invasive-cardiac-surgery-part-1-setting-up-the-case/
+physiology: 53, 37, 43
 summary: The evidence, who's suitable, and setting up the case: lung isolation, monitoring, TOE-guided femoral cannulation, draining the head, and a pre-flight checklist before anyone makes a small incision.
 ---
 The patient's on femoral bypass for a mini mitral. You've stopped ventilating so the surgeon can get the right lung down. The pump flow looks fine, but the right-sided cerebral oximetry is drifting down, and there's still a little pulse on the arterial line. The heart is still ejecting blood that has just been through lungs nobody is ventilating.

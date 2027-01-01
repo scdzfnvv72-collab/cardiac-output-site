@@ -6,6 +6,7 @@ duration: 16
 topic: Echocardiography
 series: Mitral valve on TOE, part 2 of 2
 podbean: https://cardiacoutput.podbean.com/e/the-mitral-valve-part-2-grading-regurgitation-and-stenosis/
+physiology: 24, 25, 49
 summary: Severe on last month's echo, moderate after induction. How to grade mitral regurgitation and stenosis on TOE, why anaesthesia changes the answer, and why one number is never enough.
 ---
 A patient comes for coronary bypass. Last month's echo called the mitral regurgitation severe. After induction, it looks moderate. The surgeon asks: "Do I need to touch the valve?"

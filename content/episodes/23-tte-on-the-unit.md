@@ -6,6 +6,7 @@ duration: 14
 topic: Echocardiography
 series: Echo foundations, part 1 of 2
 podbean: https://cardiacoutput.podbean.com/e/transthoracic-echo-on-the-unit-five-views-and-six-patterns/
+physiology: 49, 21, 17, 19
 summary: Three in the morning, hypotensive, a litre already in. Five views that get you a long way, six patterns you are looking for in a shocked patient, and the case where the scan you ordered for tamponade shows you hypovolaemia.
 ---
 Three in the morning. A patient on the unit is hypotensive, the noradrenaline is going up, and somebody has already given a litre. What is the fastest way to actually know what's wrong? Put a probe on them.

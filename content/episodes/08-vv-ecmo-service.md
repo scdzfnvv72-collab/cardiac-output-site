@@ -6,6 +6,7 @@ duration: 20
 topic: ECMO
 series: VV-ECMO, part 2 of 2
 podbean: https://cardiacoutput.podbean.com/e/vv-ecmo-for-residents-candidacy-runs-and-oxygenators/
+physiology: 43, 41, 11
 summary: How ECMO became a commissioned service, who actually says yes, the three levers that shorten a run, and the failing oxygenator that looks like DIC.
 ---
 Our first episode covered veno-venous ECMO the way it gets examined. This one is everything we didn't say: not the physiology, but the service. How ECMO got here, who actually says yes to a referral, and the things that genuinely shorten a run.

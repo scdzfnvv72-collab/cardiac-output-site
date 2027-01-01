@@ -6,6 +6,7 @@ duration: 19
 topic: Valves and structural heart
 series: Aortic stenosis, ICU half
 podbean: https://cardiacoutput.podbean.com/e/empty-not-vasoplegic-aortic-stenosis-after-surgery/
+physiology: 22, 18, 30, 4
 summary: The post-AVR ventricle is preload-dependent. Five litres in 24 hours, why the gradient lies in low-flow disease, and pacing after valve surgery.
 ---
 It's two in the morning. Your patient had an aortic valve replacement this afternoon, good ventricle, off bypass without a fuss, and the noradrenaline has crept up again. Your general intensive care instinct says work out why they're vasoplegic and turn the pressors up. In this specific patient, that instinct is wrong. Nine times out of ten they aren't vasoplegic. They're empty.

@@ -6,6 +6,7 @@ duration: 16
 topic: ECMO
 series: Journal club
 podbean: https://cardiacoutput.podbean.com/e/how-much-heparin-on-ecmo-rate/
+physiology: 43, 41
 summary: Sixty-five per cent had a severe bleed, eleven per cent a severe clot, and the heparin is there to prevent the eleven. RATE taken apart: the margin, the results, the critique, and what it means for a unit already running low-dose heparin.
 ---
 Sixty-five per cent of patients on standard-dose heparin on ECMO had a severe bleed. Eleven per cent had a severe clot. And the heparin is there to prevent the eleven.

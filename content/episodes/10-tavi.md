@@ -6,6 +6,7 @@ duration: 21
 topic: Valves and structural heart
 series: Aortic stenosis, cath-lab half
 podbean: https://cardiacoutput.podbean.com/e/tavi-for-residents-evidence-rapid-pacing-and-sedation/
+physiology: 22, 27, 14, 50
 summary: The anaesthetic is lidocaine into the groin, and that does not make it low risk. The evidence arc from PARTNER to Evolut, and what our value in the cath lab actually is.
 ---
 Everybody asks how you anaesthetise a patient for a TAVI. The answer takes about four seconds: it's lidocaine into the groin. For more than 95% of our patients that is very nearly it, transfemoral, local anaesthetic, a little procedural sedation from a nurse, and they never meet an anaesthetist at all.

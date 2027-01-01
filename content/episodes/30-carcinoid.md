@@ -5,6 +5,7 @@ date: 2026-10-17
 duration: 18
 topic: Valves and structural heart
 podbean: https://cardiacoutput.podbean.com/e/carcinoid-heart-disease-ready-for-the-ventricle/
+physiology: 35, 26, 19
 summary: Never give adrenaline in carcinoid? Where that rule came from, why serotonin wrecks the right side of the heart, the right ventricle that fails once the valve works, and the handover for day one on the unit.
 ---
 In carcinoid syndrome, you must never give adrenaline. Most of us were taught that, but it comes from decades-old experiments in end-stage patients who had never been near octreotide. So does the rule still stand?

@@ -6,6 +6,7 @@ duration: 16
 topic: Cardiopulmonary bypass and theatre
 series: Heart failure, theatre half
 podbean: https://cardiacoutput.podbean.com/e/cardiac-theatre-for-residents-vasoplegia-sam-and-pacing/
+physiology: 39, 30, 16, 40
 summary: The vasoplegia ladder, coming off bypass with a failing RV, systolic anterior motion, and a proper deep dive on epicardial pacing — including the trap that causes R-on-T.
 ---
 Your noradrenaline is climbing, and climbing, and the pressure still won't hold. The tank's the right size and the pump is working. So what do you reach for next?

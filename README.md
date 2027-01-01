@@ -5,6 +5,8 @@ Static site generated from Markdown. No framework, no npm dependencies: `node bu
 ```
 content/episodes/*.md   one file per episode — essay, chapters, takeaways, questions, references
 content/topics.json     the topic groupings shown on Learn and the home page
+content/physiology/*.md The Physiology Companion, one file per chapter, plus parts.json, terms.json, exams.md, abbreviations.md
+assets/physiology/      chapter diagrams
 templates/              about page and hero SVG
 assets/                 style.css, site.js, favicon; host photos mike.jpg and calum.jpg; add og.jpg (1200×630)
 data/episodes.json      cached Podbean feed (audio URLs); refreshed by the GitHub Action
@@ -26,6 +28,7 @@ duration: 21
 topic: ECMO                      # must match a name in content/topics.json
 series: Optional pairing label
 podbean: https://cardiacoutput.podbean.com/e/slug/
+physiology: 43, 11, 10           # optional: related chapter numbers, most relevant first
 summary: One sentence for lists and search previews.
 ---
 Essay paragraphs. ## headings and ### subheadings work. **bold**, *italic*, [links](url).
@@ -52,6 +55,16 @@ R: The reasoning (rendered as "Why:")
 The `## Key takeaways` heading, the `::: chapters` block and the `::: qa` block are the only special syntax. Everything else is ordinary Markdown-lite.
 
 The in-page player matches the episode `title:` against the Podbean feed to find the mp3, so keep the title identical to the one on Podbean.
+
+## Physiology chapters
+
+Chapters link to episodes in three ways, all set from the episode side:
+
+- `physiology:` in an episode's frontmatter lists its chapters. Those chapters then list the episode, and the topic on Learn picks them up.
+- `content/physiology/terms.json` maps words to chapters. The first mention of each in an episode essay becomes a link, so new episodes are linked without extra work.
+- "Chapter 19" or "Part 9" in a chapter's text becomes a link, except in its references.
+
+Chapters use the same Markdown as episodes, plus tables, `::: objectives`, `::: figure file.png` (title line, then caption line), ` ```latex ` equations (a small subset; the build stops on anything it can't draw) and an optional `H:` hint line in `::: qa`. `## Key points` renders in the sidebar. Name source books and guideline bodies only under `## References`.
 
 ## Local preview
 

@@ -5,6 +5,7 @@ date: 2026-09-12
 duration: 23
 topic: Cardiopulmonary bypass and theatre
 podbean: https://cardiacoutput.podbean.com/e/cardiopulmonary-bypass-what-it-does-to-the-patient/
+physiology: 37, 9, 56, 54
 summary: The circuit component by component, the right radial rule, how the patient is anaesthetised on pump, why the ACT won't rise, cardioplegia mechanisms, and the eight-step separation checklist.
 ---
 "Draw me a cardiopulmonary bypass circuit." Venous cannula, reservoir, pump, oxygenator, back to the aorta, cross-clamp, cardioplegia, vents, suckers. Good, that's a pass. The mark comes when you can say what each component does to the patient rather than what it does to the blood, and that is the difference between a trainee who has memorised a diagram and a senior who understands a machine.

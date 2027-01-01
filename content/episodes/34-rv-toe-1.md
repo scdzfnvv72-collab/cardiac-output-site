@@ -6,6 +6,7 @@ duration: 12
 topic: Echocardiography
 series: Right ventricle on TOE, part 1 of 2
 podbean: https://cardiacoutput.podbean.com/e/the-right-ventricle-part-1-anatomy-physiology-and-views/
+physiology: 19, 10, 26
 summary: Once dismissed as a passive conduit, the right ventricle can sink a patient coming off bypass. Its anatomy and blood supply, why more fluid can lower the output, the six TOE views, and how to read the septum.
 ---
 In the 1940s, researchers burned away most of the right ventricular free wall in dogs, and the venous pressure barely moved. For decades, the right ventricle was treated as a passive conduit. Nobody who has watched one fail coming off bypass believes that now.

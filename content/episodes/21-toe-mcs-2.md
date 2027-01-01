@@ -6,6 +6,7 @@ duration: 25
 topic: Mechanical circulatory support
 series: TOE for mechanical support, part 2 of 2
 podbean: https://cardiacoutput.podbean.com/e/toe-for-mechanical-support-2-vads-and-the-impella/
+physiology: 44, 19, 49
 summary: Sort out the vocabulary first — which ventricle, how long, surgical or percutaneous. Then the pre- and post-implant echo, the septum as the most useful structure on the screen, and the Impella.
 ---
 Before we touch a single image, we sort out the vocabulary, because almost everyone muddles these devices, and once you have muddled them you cannot reason about them. People say "VAD" and mean five different machines, sitting in different places, for different lengths of time.

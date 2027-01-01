@@ -5,6 +5,7 @@ date: 2026-10-18
 duration: 12
 topic: Haemodynamics and the failing heart
 podbean: https://cardiacoutput.podbean.com/e/the-cath-lab-call-anaesthesia-for-primary-pci/
+physiology: 6, 31, 14, 50
 summary: The bleep goes: primary PCI, five minutes. Who could be waiting for you, working in a room that wasn't built for anaesthetists, when to intubate, and saying "cardiogenic shock" out loud while there is still time to act.
 ---
 "Anaesthetist to the cath lab. Primary PCI, five minutes." Then the pause, while everyone waits to hear whether the patient is self-ventilating or intubated.

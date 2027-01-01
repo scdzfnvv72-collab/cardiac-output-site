@@ -6,6 +6,7 @@ duration: 19
 topic: ECMO
 series: VV-ECMO, part 1 of 2
 podbean: https://cardiacoutput.podbean.com/e/vv-ecmo-for-residents-physiology-evidence-troubleshooting/
+physiology: 43, 11, 10, 36
 summary: Sweep for CO₂, flow for oxygen, who qualifies, and how to read CESAR and EOLIA honestly. Plus the 2am troubleshooting round.
 ---
 It's three in the morning. Your patient is proned, paralysed, on 100% oxygen, and his P/F ratio is 70. Do you keep cranking the ventilator, or do you pick up the phone?

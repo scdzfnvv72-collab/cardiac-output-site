@@ -6,6 +6,7 @@ duration: 18
 topic: Bleeding and haemostasis
 series: Bleeding week, theatre half
 podbean: https://cardiacoutput.podbean.com/e/protamine-the-most-dangerous-drug-we-give-every-day/
+physiology: 41, 33, 56
 summary: Anticipating who will bleed, aprotinin's TEG trap, acquired von Willebrand disease, the three protamine reactions, heparin rebound at 4am, and the HIT salvage case.
 ---
 You will have noticed that consultants tend to give the protamine themselves, and if you're an ST3 who hasn't done much cardiac, nobody asks you to do it. Most people assume that's habit. It isn't.

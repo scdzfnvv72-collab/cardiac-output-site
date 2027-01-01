@@ -34,6 +34,7 @@ Match that format exactly. Do not invent new front-matter fields; if you think o
 For each episode in the manifest, read its transcript (`content/transcripts/NN-slug.txt`) and show notes, then write `content/episodes/NN-slug.md` containing the same sections as existing episodes, typically:
 
 - **Front matter** — title, number, date, duration, audio URL, Podbean link, topic tags from the existing tag set.
+- **Related physiology** (front matter `physiology:`): one to four chapter numbers from `content/physiology/`, most relevant first. Leave the field out if no chapter fits.
 - **Essay** — 600–1000 words in the register of the existing essays: what the episode argued, the evidence discussed, the practical points. Written from the transcript, not padded from general knowledge. Where Mike and Calum disagree on air, present both positions rather than resolving them. Use UK spelling and UK drug names.
 - **Chapter markers** — 5–8 with `mm:ss` timestamps derived from where topics change in the transcript. If the transcript has no timestamps, distribute markers proportionally across the stated duration and flag them as approximate in the PR body.
 - **Key takeaways** — 4–6 short lines for the sidebar.
