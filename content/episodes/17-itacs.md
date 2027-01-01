@@ -1,7 +1,7 @@
 ---
 number: 17
 title: Journal Club: Iron Before Cardiac Surgery (ITACS)
-date: 2026-09-06
+date: 2026-09-07
 duration: 20
 topic: Bleeding and haemostasis
 series: Journal club

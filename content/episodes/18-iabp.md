@@ -1,7 +1,7 @@
 ---
 number: 18
 title: Intra-Aortic Balloon Pumps: Timing, Traces and Trials
-date: 2026-09-10
+date: 2026-09-11
 duration: 27
 topic: Mechanical circulatory support
 podbean: https://cardiacoutput.podbean.com/e/intra-aortic-balloon-pumps-timing-traces-and-trials/

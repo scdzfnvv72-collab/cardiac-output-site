@@ -1,7 +1,7 @@
 ---
 number: 19
 title: Cardiopulmonary Bypass: What It Does to the Patient
-date: 2026-09-11
+date: 2026-09-12
 duration: 23
 topic: Cardiopulmonary bypass and theatre
 podbean: https://cardiacoutput.podbean.com/e/cardiopulmonary-bypass-what-it-does-to-the-patient/
