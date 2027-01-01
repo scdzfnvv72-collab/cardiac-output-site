@@ -19,7 +19,7 @@ A couple of mornings a week, regional cases discussed, antibiotics and imaging r
 
 ## Timing
 
-The indications for surgery (prosthetic material, severe regurgitation, uncontrolled infection and embolic risk, with the vegetation sizes worth memorising) and the argument that matters most. Guidance says emergency or urgent, and some read that as "theatre now". The case made here is that there is almost always a twenty-four hour window to bring that patient to intensive care first: filter them, take fluid off, start inotropes, fix the antibiotics, correct the metabolic mess. Because if you take a grossly overloaded septic patient, put them on bypass and repair their valve, they will not come off bypass. That day isn't a delay. It's what makes the operation survivable.
+The indications for surgery (prosthetic material, severe regurgitation, uncontrolled infection and embolic risk, with the vegetation sizes worth memorising) and the argument that matters most. Guidance says emergency or urgent, and some read that as "theatre now". If the patient can be stabilised, use the hours before surgery: filter, treat the infection, support the circulation. If pulmonary oedema or shock from the valve lesion persists despite this, surgery is the treatment and should not wait.
 
 ## In theatre
 
@@ -51,7 +51,7 @@ Cytokine absorbers: what they are, why an endocarditis patient in particular get
 - Every suspected case should be discussed with an endocarditis team; there is a route in from any hospital
 - Operate for prosthetic material, severe regurgitation, uncontrolled infection or embolic risk; vegetations over 10 mm after an embolus, or over 15 mm in isolation
 - Surgery is contraindicated with intracranial haemorrhage or coma, but the restrictions around stroke have relaxed
-- There is almost always a twenty-four hour window to optimise (filter, inotropes, antibiotics, fluid off), and that isn't a delay, it's what lets them come off bypass
+- If the patient can be stabilised, use the hours before surgery: filter, treat the infection, support the circulation. If pulmonary oedema or shock from the valve lesion persists despite this, surgery is the treatment and should not wait.
 - Send tissue for 16S PCR: it may be the only chance to identify the organism
 - Aortic valves tend to be replaced; up to 80% of mitral valves can be repaired
 - These patients are thrombotic rather than coagulopathic, but when they bleed it can be catastrophic
@@ -63,8 +63,8 @@ Cytokine absorbers: what they are, why an endocarditis patient in particular get
 ## Questions
 ::: qa
 Q: A septic patient with severe mitral regurgitation from endocarditis, 8 litres positive, on noradrenaline, is listed as "urgent". The surgeon wants to go tonight. What do you argue?
-A: Bring them to intensive care for twenty-four hours first: filter and remove fluid, start inotropes, optimise antibiotics and correct the acidosis, then operate.
-R: A grossly overloaded, septic, acidotic patient placed on bypass will not separate from it. The delay is short, the indication does not evaporate, and the optimisation converts an unsurvivable operation into a survivable one. The exceptions are ongoing embolisation, uncontrolled infection with abscess, or haemodynamic collapse that cannot be stabilised.
+A: Start optimising in intensive care now, and agree the timing with the surgeon and endocarditis team. If the patient stabilises, use those hours. If pulmonary oedema or shock persists, operate without waiting.
+R: A grossly overloaded, septic, acidotic patient placed on bypass may not separate from it. The delay is short, the indication does not evaporate, and the optimisation converts an unsurvivable operation into a survivable one. The exceptions are ongoing embolisation, uncontrolled infection with abscess, or haemodynamic collapse that cannot be stabilised.
 
 Q: The ACT after 400 units/kg of heparin is 280 seconds in a patient who arrived on a heparin infusion. What next?
 A: Give antithrombin III (around 500 units), not more heparin.
