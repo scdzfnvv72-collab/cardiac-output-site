@@ -180,7 +180,7 @@ const subscribe = `<div class="subscribe">
   <a class="btn primary" href="${SITE.apple}" rel="noopener">${icons.apple} Apple Podcasts</a>
   <a class="btn" href="${SITE.spotify}" rel="noopener">${icons.spotify} Spotify</a>
   <a class="btn" href="${SITE.podbean}" rel="noopener">${icons.podbean} Podbean</a>
-  <a class="btn" href="${SITE.rss}">${icons.rss} RSS</a>
+  <a class="btn" href="${SITE.rss}" data-copy-link>${icons.rss} <span data-copy-label>Copy RSS link</span></a>
 </div>`;
 
 function page({ title, desc, path, nav, body, depth = 0 }) {
@@ -223,7 +223,7 @@ ${body}
 <footer class="site-footer"><div class="wrap">
   <p>Cardiac Output is recorded at Wythenshawe Hospital, Manchester. It is free to access, carries no advertising or sponsorship, and neither host takes any income from it.</p>
   <p>For medical education for healthcare professionals. Not clinical advice. Practice described reflects local Wythenshawe practice at the time of recording — always follow your own centre's guidelines.<br>
-  <a href="${SITE.bluesky}" rel="noopener">Bluesky</a> · <a href="${SITE.x}" rel="noopener">X</a> · <a href="${SITE.podbean}" rel="noopener">Podbean</a> · <a href="${SITE.rss}">RSS</a> · <a href="https://ecmo.uk" rel="noopener">ecmo.uk</a></p>
+  <a href="${SITE.bluesky}" rel="noopener">Bluesky</a> · <a href="${SITE.x}" rel="noopener">X</a> · <a href="${SITE.podbean}" rel="noopener">Podbean</a> · <a href="${SITE.rss}" data-copy-link><span data-copy-label>Copy RSS link</span></a> · <a href="https://ecmo.uk" rel="noopener">ecmo.uk</a></p>
 </div></footer>
 <script src="${r}assets/site.js"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${SITE.cfToken}"}'></script>
