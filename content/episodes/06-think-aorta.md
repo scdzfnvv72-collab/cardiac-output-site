@@ -19,7 +19,7 @@ A distinction people use interchangeably and shouldn't. It hangs entirely on hyp
 
 ## The disease
 
-The syndromes that should raise your suspicion: Marfan, Turner, bicuspid aortic valve, Ehlers-Danlos. The trap is that these patients are usually not under surveillance because nobody has ever diagnosed them. Stanford and DeBakey classification, roughly one percent mortality per hour for the first forty-eight hours, and the contrasting logic for a chronic aneurysm, where you watch and wait until 5.5 cm in the ascending aorta or 6.5 cm descending.
+The syndromes that should raise your suspicion: Marfan, Turner, bicuspid aortic valve, Ehlers-Danlos. The trap is that these patients are usually not under surveillance because nobody has ever diagnosed them. Stanford and DeBakey classification, roughly one percent mortality per hour for the first forty-eight hours, and the contrasting logic for a chronic aneurysm, where you watch and wait until 5.5 cm, ascending or descending.
 
 It gets missed as ACS, PE, an acute abdomen or anxiety, and the consequence is that you anticoagulate a patient who was going to bleed anyway. What they need is a CT chest and a phone call to a cardiac centre.
 
@@ -47,7 +47,7 @@ Heart rate matters as much as pressure: shear stress relates to dP/dt, so you're
 - Hypertensive urgency, without organ damage, does not mandate emergency treatment
 - Patients presenting with dissection are often undiagnosed; it may be the first time anyone has looked at them properly
 - Type A is any dissection involving the ascending aorta; roughly 1% mortality per hour for the first 48 hours
-- Chronic aneurysm is different logic: surveillance, then operate above 5.5 cm ascending or 6.5 cm descending
+- Chronic aneurysm is different logic: surveillance, then operate at 5.5 cm, ascending or descending
 - It gets missed as ACS, PE, acute abdomen or anxiety, and those patients arrive anticoagulated
 - Treat pain first, then anti-impulse therapy: shear stress is about dP/dt, not just peak pressure
 - Target systolic 100–120 and a rate of 60–70, using an infusion rather than boluses to avoid overshoot

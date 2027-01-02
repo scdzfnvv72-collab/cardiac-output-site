@@ -57,7 +57,7 @@ In the case, a 19 mm valve in a large man with a BSA over 2 m² is likely to be 
 
 Transcatheter procedures produce the same end result as surgery, a relieved stenosis or a reduced leak, but in a beating heart without bypass, so the physiology of each step is exposed.
 
-**TAVI.** Balloon valvuloplasty and deployment of a balloon-expandable valve are done during rapid ventricular pacing, typically at 160 to 200 per minute. The ventricle no longer fills or ejects effectively, so pulse pressure and forward flow almost stop and the valve is not pushed out of position. The cost is myocardial ischaemia in a hypertrophied ventricle whose perfusion depends on diastolic pressure. Runs are kept short and arterial pressure is raised before pacing starts so that the heart recovers quickly afterwards.
+**TAVI.** Balloon valvuloplasty and deployment of a balloon-expandable valve are done during rapid ventricular pacing, typically at over 200 per minute. The ventricle no longer fills or ejects effectively, so pulse pressure and forward flow almost stop and the valve is not pushed out of position. The cost is myocardial ischaemia in a hypertrophied ventricle whose perfusion depends on diastolic pressure. Runs are kept short and arterial pressure is raised before pacing starts so that the heart recovers quickly afterwards.
 
 Once the valve is in place, afterload falls abruptly. Most ventricles respond with a larger stroke volume, but a small, thick, hyperdynamic ventricle can develop a dynamic intracavity or outflow gradient (sometimes called the suicide ventricle), managed with volume, vasoconstriction and avoidance of inotropes. Complications that need recognising immediately are:
 

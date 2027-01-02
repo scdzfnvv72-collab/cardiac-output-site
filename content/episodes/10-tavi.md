@@ -66,7 +66,7 @@ Minimalist TAVI and the fall in mortality from over 5% to under 2%; why rapid ve
 
 ## Questions
 ::: qa
-Q: Why is rapid ventricular pacing at 180–220 used during balloon-expandable valve deployment?
+Q: Why is rapid ventricular pacing at over 200 per minute used during balloon-expandable valve deployment?
 A: To reduce stroke volume and pulse pressure to almost nothing so the balloon and valve are not ejected from the annulus during inflation.
 R: A few seconds of near-standstill is tolerated by most ventricles, but a patient with a poor LV may not recover from it; in that case a self-expanding valve, deployed slowly without rapid pacing, avoids the problem entirely.
 

@@ -35,7 +35,7 @@ That answers the case. Pregnancy increases cardiac output by 30 to 50% and raise
 
 | Measure | Severe |
 | --- | --- |
-| Mitral valve area (planimetry or pressure half-time) | Under 1.5 cm² is clinically significant; under 1.0 cm² severe |
+| Mitral valve area (planimetry or pressure half-time) | 1.5 cm² or less |
 | Mean gradient | Over 10 mmHg (heart-rate dependent; supportive only) |
 | Pulmonary artery systolic pressure | Over 50 mmHg supports severity |
 
@@ -62,7 +62,7 @@ It is unreliable immediately after balloon valvotomy, with significant AR, with 
 - The gradient depends on flow and diastolic time, not only on valve area.
 - Tachycardia, pregnancy and AF raise the gradient without any change in the valve.
 - Keep these patients slow and avoid rises in PVR.
-- MVA under 1.5 cm² is significant; under 1.0 cm² is severe.
+- MVA of 1.5 cm² or less is severe.
 
 ## Viva questions
 
