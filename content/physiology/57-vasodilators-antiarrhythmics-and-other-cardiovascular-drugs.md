@@ -39,7 +39,7 @@ In cardiac surgical patients with acute hypertension, the ECLIPSE trials compare
 
 Inhaled agents reach only ventilated alveoli, so they dilate the vessels serving those units. This lowers PVR and improves ventilation-perfusion matching, whereas intravenous vasodilators dilate vessels in poorly ventilated lung too, can worsen shunt and lower systemic pressure.
 
-- **Inhaled nitric oxide** (typically 5 to 20 ppm) is inactivated by haemoglobin almost immediately, so its systemic effects are small. Problems are methaemoglobinaemia, nitrogen dioxide formation, rebound pulmonary hypertension on abrupt withdrawal and a rise in left atrial pressure if the left ventricle is poor and more blood reaches it.
+- **Inhaled nitric oxide** (typically 5 to 30 ppm) is inactivated by haemoglobin almost immediately, so its systemic effects are small. Problems are methaemoglobinaemia, nitrogen dioxide formation, rebound pulmonary hypertension on abrupt withdrawal and a rise in left atrial pressure if the left ventricle is poor and more blood reaches it.
 - **Inhaled prostacyclin analogues** (epoprostenol, iloprost) act through cyclic AMP and have a similar profile at lower cost, with some platelet inhibition.
 - **Oral and intravenous agents** for chronic pulmonary hypertension (sildenafil, endothelin receptor antagonists, intravenous prostacyclin) should be continued through surgery; stopping them can cause a crisis (Chapter 33).
 

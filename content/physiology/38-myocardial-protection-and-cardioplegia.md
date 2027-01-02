@@ -38,7 +38,7 @@ A beating, empty, normothermic heart uses about 5.5 mL O₂/100 g/min. A fibrill
 
 - **Antegrade:** into the aortic root, below the clamp, reaching the coronaries through their ostia. Fails with significant AR (Chapter 23) and distributes poorly beyond severe stenoses.
 - **Direct ostial:** cannulae into each coronary ostium when the aortic root is open.
-- **Retrograde:** through the coronary sinus, perfusing backwards through the veins. Reaches territory beyond stenoses but protects the RV poorly because much RV drainage bypasses the coronary sinus. Correct placement shows a coronary sinus pressure of about 30 to 50 mmHg during delivery; a pressure like CVP suggests the catheter is out of the sinus, and a very high pressure suggests it is against the wall.
+- **Retrograde:** through the coronary sinus, perfusing backwards through the veins. Reaches territory beyond stenoses but protects the RV poorly because much RV drainage bypasses the coronary sinus. With correct placement, coronary sinus pressure rises during delivery and is kept below 40 mmHg; a pressure like CVP suggests the catheter is out of the sinus, and a very high pressure suggests it is against the wall.
 - **Combined antegrade and retrograde** improves distribution.
 
 ## Back to the case
@@ -66,7 +66,7 @@ Q: Compare blood and crystalloid cardioplegia.
 A: **Blood versus crystalloid.** Blood cardioplegia carries oxygen, buffers, has better oncotic pressure and free-radical scavenging, and causes less haemodilution. Crystalloid is simpler and has a lower viscosity at low temperatures. Del Nido solution (crystalloid mixed with blood in a 4:1 ratio, with lidocaine and magnesium) gives long arrest with single dosing. Clinical outcome differences between solutions are small.
 
 Q: What are the advantages and limitations of retrograde cardioplegia?
-A: **Retrograde cardioplegia.** Given through the coronary sinus. Advantages: reaches myocardium beyond coronary stenoses, works with aortic regurgitation or an open root, can be given without interrupting surgery, and flushes air and debris. Limitations: the RV and posterior septum are poorly protected because venous drainage bypasses the coronary sinus; risk of sinus rupture if pressure exceeds about 50 mmHg; slower arrest.
+A: **Retrograde cardioplegia.** Given through the coronary sinus. Advantages: reaches myocardium beyond coronary stenoses, works with aortic regurgitation or an open root, can be given without interrupting surgery, and flushes air and debris. Limitations: the RV and posterior septum are poorly protected because venous drainage bypasses the coronary sinus; risk of sinus rupture, so pressure is kept below 40 mmHg; slower arrest.
 
 Q: What would you do if electrical activity returned during the cross-clamp period?
 A: **Return of electrical activity.** It means washout or inadequate delivery and increases oxygen consumption. Tell the surgeon; give a further dose of cardioplegia (by another route if needed); check the cross-clamp, aortic regurgitation, vent function and cooling; consider whether non-coronary collateral flow is warming the heart.

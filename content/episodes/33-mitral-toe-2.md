@@ -64,7 +64,7 @@ We finish by writing the report the surgeon in the cold open actually needs.
 - Systolic flow reversal in two or more pulmonary veins is specific for severe MR; an A-dominant mitral inflow argues against it
 - Secondary MR is load-dependent, often slit-like and underestimated — the best time to grade it is preoperatively, awake
 - Rheumatic MS: commissural fusion, thickened tips, chordal involvement and diastolic doming; check the LA appendage for thrombus
-- MS severity: mild >2.5 cm² and mean gradient <5 mmHg; moderate 1.6–2.5 cm² and 5–9 mmHg; severe <1.5 cm² and >10 mmHg — report the heart rate
+- MS severity: mild >2.5 cm² and mean gradient <5 mmHg; moderate 1.6–2.5 cm² and 5–9 mmHg; severe ≤1.5 cm² and >10 mmHg — report the heart rate
 - Pressure half-time: MVA ≈ 220 ÷ PHT; distorted by anything that changes LV filling, and unreliable straight after repair or valvotomy
 - 3D planimetry at the leaflet tips is the preferred way to measure mitral valve area
 

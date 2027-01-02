@@ -27,7 +27,7 @@ Risk stratification up to "extreme high risk", where you cannulate the groin bef
 
 ## Coming off
 
-The written escalation ladder: milrinone, dopamine and noradrenaline, then sequential pacing, then the balloon pump, then nitric at 20 ppm, then conversion to VA-ECMO. You do not re-heparinise. Vasoplegia and its most dangerous trap: give methylene blue to a patient who is actually in a low cardiac output state and you have put a brick wall in front of the heart. Then the TOE numbers for the pulmonary vein and PA anastomoses, and an end-of-case checklist that includes putting the vascath in yourself.
+The written escalation ladder: milrinone, dopamine and noradrenaline, then sequential pacing, then the balloon pump, then nitric at 5–30 ppm, then conversion to VA-ECMO. You do not re-heparinise. Vasoplegia and its most dangerous trap: give methylene blue to a patient who is actually in a low cardiac output state and you have put a brick wall in front of the heart. Then the TOE numbers for the pulmonary vein and PA anastomoses, and an end-of-case checklist that includes putting the vascath in yourself.
 
 ::: chapters
 (00:00) Cold open — a donor heart is coming
